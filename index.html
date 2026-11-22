@@ -1,0 +1,1559 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shakti Awards 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Shakti Awards 2027 honours 100 Bengaluru women achievers on 6 February 2027. Nominate yourself or a woman you admire for ₹4,999. Nominations close 30 December.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: white canvas with soft colour washes behind every section, a magenta-to-coral thread for action, gold for the trophy moments. */
+:root{
+  --bg:#ffffff; --fg:#2a0e2e; --muted:#6f5a72; --line:#f0dbe8;
+  --magenta:#d81b74; --violet:#7b2cbf; --coral:#ff6f61; --gold:#f2b134; --gold-ink:#3a2500;
+  --blush:#fff0f6; --lav:#f4ecff; --peach:#fff3ea; --mint:#eefaf4;
+  --card:#ffffff; --shadow:0 14px 40px -18px rgba(216,27,116,.28);
+  --grad:linear-gradient(135deg,#d81b74 0%,#ff6f61 100%); --grad2:linear-gradient(135deg,#7b2cbf 0%,#d81b74 100%); --grad-gold:linear-gradient(135deg,#f7c75c,#e89a1c);
+  --display:"Poppins","Inter",system-ui,sans-serif; --body:"Inter","Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --bg:#1a0a1f; --fg:#fbeff6; --muted:#c9afc6; --line:#3b1f40; --magenta:#ff4d9a; --violet:#b07cff; --coral:#ff8a7e; --gold:#f7c75c; --gold-ink:#2a1a00;
+  --blush:#2a1030; --lav:#26143a; --peach:#2e1a22; --mint:#16281f; --card:#24102a; --shadow:0 14px 40px -18px rgba(0,0,0,.6); color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#1a0a1f; --fg:#fbeff6; --muted:#c9afc6; --line:#3b1f40; --magenta:#ff4d9a; --violet:#b07cff; --coral:#ff8a7e; --gold:#f7c75c; --gold-ink:#2a1a00;
+  --blush:#2a1030; --lav:#26143a; --peach:#2e1a22; --mint:#16281f; --card:#24102a; --shadow:0 14px 40px -18px rgba(0,0,0,.6); color-scheme:dark }
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;position:relative}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+/* Soft colour washes behind the whole page */
+.washes{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.washes i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.washes .a{width:60vw;height:60vw;left:-20vw;top:-18vw;background:#ffd1e6}
+.washes .b{width:50vw;height:50vw;right:-18vw;top:10vw;background:#e6d6ff}
+.washes .c{width:55vw;height:55vw;left:10vw;bottom:-25vw;background:#ffe1d1}
+.washes .t{position:absolute;inset:0;background:url(img/texture.jpg) center/cover no-repeat;opacity:.55;filter:none;border-radius:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .washes .t{opacity:.08}}
+:root[data-theme="dark"] .washes .t{opacity:.08}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .washes i{opacity:.22}}
+:root[data-theme="dark"] .washes i{opacity:.22}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.12;text-wrap:balance;margin:0;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,5.6vw,4.1rem);font-weight:800;line-height:1.06}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.narrow{max-width:760px}
+section{padding-block:clamp(56px,8vw,104px);position:relative}
+.band{background:linear-gradient(180deg,var(--blush),var(--lav))}
+.band-peach{background:linear-gradient(180deg,var(--peach),var(--blush))}
+.eyebrow{font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;display:inline-flex;align-items:center;gap:10px;color:var(--magenta)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:62ch}
+.center{text-align:center}
+.center .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 26px;font-weight:600;font-size:.98rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--display);transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 24px -10px rgba(216,27,116,.6)}
+.btn-primary:hover{filter:brightness(1.06)}
+.btn-ghost{border-color:var(--line);background:var(--card);color:var(--fg)}
+.btn-ghost:hover{border-color:var(--magenta);color:var(--magenta)}
+.btn-wa{background:#25d366;color:#07301a}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.price{font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums}
+.grad-text{color:var(--magenta)}
+
+/* Top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.brand{font-family:var(--display);font-weight:800;letter-spacing:.04em;text-decoration:none;display:flex;align-items:center;gap:10px;font-size:1.05rem}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:.9rem}
+.top nav{display:flex;gap:18px;align-items:center}
+.brand .logo{height:40px;width:auto;border-radius:8px;display:block}
+@media (max-width:520px){.brand span{display:none}}
+.about{background:linear-gradient(180deg,var(--bg),var(--blush))}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+.about-logo{background:#2b001c;border-radius:28px;padding:28px;box-shadow:var(--shadow)}
+.about-logo img{width:100%;display:block}
+.belief{margin-top:20px;font-family:var(--display);font-weight:700;font-size:1.25rem;padding:16px 20px;border-left:4px solid var(--gold);background:var(--card);border-radius:0 16px 16px 0}
+.vm{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media (max-width:900px){.vm{grid-template-columns:1fr}}
+.vm-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;min-width:0}
+.vm-card p{color:var(--muted);margin-top:12px;font-size:.97rem}
+.vm-card ul{margin:12px 0 0;padding-left:0;list-style:none;display:grid;gap:8px}
+.vm-card li{display:flex;gap:10px;font-size:.95rem}
+.vm-card li::before{content:"✓";color:var(--magenta);font-weight:800}
+.movement{margin:44px auto 0;max-width:820px;text-align:center;font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,2.4vw,1.6rem);line-height:1.4;color:var(--magenta)}
+.top nav a.link{text-decoration:none;color:var(--muted);font-weight:500;font-size:.92rem}
+.top nav a.link:hover{color:var(--magenta)}
+.top .btn{padding:10px 18px;font-size:.9rem}
+@media (max-width:760px){.top nav a.link{display:none}}
+
+/* Hero */
+.hero{padding-block:clamp(40px,6vw,88px) clamp(40px,6vw,80px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1 em{font-style:normal;color:var(--magenta)}
+.hero .lead{margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:.9rem;box-shadow:0 4px 14px -8px rgba(123,44,191,.3)}
+.chip b{font-family:var(--display);font-weight:800;color:var(--magenta)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.visual{position:relative;min-width:0}
+.frame{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/4.4;max-width:100%;background:var(--grad2);box-shadow:var(--shadow)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame .art{position:absolute;inset:0;width:100%;height:100%}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(42,14,46,.55));pointer-events:none}
+.frame .cap{position:absolute;left:22px;right:22px;bottom:22px;color:#fff;font-family:var(--display);font-weight:600;font-size:1.05rem;text-shadow:0 2px 12px rgba(0,0,0,.4);z-index:2}
+.frame .cap small{display:block;font-family:var(--body);font-weight:400;opacity:.9;font-size:.88rem}
+.stage{position:absolute;left:-18px;bottom:-26px;background:var(--card);border-radius:22px;padding:18px 20px;box-shadow:var(--shadow);border:1px solid var(--line);min-width:260px;z-index:3}
+@media (max-width:900px){.stage{position:static;margin-top:16px}}
+.stage .k{font-family:var(--display);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta);font-weight:700}
+.stage .big{font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1.1;margin-top:4px}
+.count{display:flex;gap:8px;margin-top:12px;font-variant-numeric:tabular-nums}
+.count div{flex:1;background:var(--blush);border-radius:12px;padding:8px 4px;text-align:center}
+.count b{display:block;font-family:var(--display);font-size:1.3rem;font-weight:800;line-height:1;color:var(--magenta)}
+.count small{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.counter{margin-top:10px;font-size:.88rem;color:var(--muted)}
+
+/* Marquee */
+.marquee{overflow:hidden;background:var(--grad);color:#fff;padding-block:14px;font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;white-space:nowrap}
+.marquee .track{display:inline-block;animation:slide 28s linear infinite}
+.marquee span{display:inline-block;padding:0 26px}
+.marquee span::after{content:"✦";margin-left:26px;opacity:.7}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+
+/* Pain */
+.pains{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media (max-width:900px){.pains{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.pains{grid-template-columns:1fr}}
+.pain{background:var(--card);border-radius:22px;padding:24px;border:1px solid var(--line);min-width:0;box-shadow:0 10px 30px -22px rgba(123,44,191,.4)}
+.pain .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px;color:#fff}
+.pain h3{margin-bottom:6px}
+.pain p{color:var(--muted);font-size:.96rem}
+
+/* Recognition */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.benefits{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.benefits li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;min-width:0}
+.benefits li i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--magenta);font-style:normal;font-weight:700;font-size:.9rem;flex:none;font-family:var(--display)}
+.benefits li.gold i{background:var(--grad-gold);color:var(--gold-ink)}
+.benefits b{display:block}
+.benefits span{color:var(--muted);font-size:.95rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow)}
+.panel.hi{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad-gold) border-box}
+.panel h3{margin:12px 0 16px;font-size:1.35rem}
+.tag{display:inline-block;font-family:var(--display);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--blush);color:var(--magenta);font-weight:700}
+.tag.gold{background:var(--grad-gold);color:var(--gold-ink)}
+.tag.violet{background:var(--lav);color:var(--violet)}
+
+/* Ceremony flow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:f}
+@media (max-width:980px){.flow{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:600px){.flow{grid-template-columns:1fr}}
+.flow div{counter-increment:f;background:var(--card);border-radius:20px;padding:22px 18px;border:1px solid var(--line);min-width:0;position:relative}
+.flow div::before{content:counter(f);position:absolute;top:-12px;left:18px;width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:.85rem}
+.flow b{display:block;font-family:var(--display);margin:6px 0 6px;font-size:1.02rem}
+.flow p{color:var(--muted);font-size:.92rem}
+
+/* Criteria */
+.criteria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.criteria{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.criteria{grid-template-columns:1fr}}
+.crit{padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--line);min-width:0;display:flex;gap:14px;align-items:start}
+.crit i{width:42px;height:42px;border-radius:12px;background:var(--lav);display:grid;place-items:center;font-style:normal;font-size:1.2rem;flex:none}
+.crit b{display:block;font-family:var(--display)}
+.crit span{color:var(--muted);font-size:.92rem}
+
+/* Community */
+.circle{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+@media (max-width:860px){.circle{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.circle{grid-template-columns:1fr}}
+.circle .c{padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line);min-width:0}
+.circle .c .ic{font-size:1.6rem;margin-bottom:10px}
+.circle .c h3{font-size:1.08rem;margin-bottom:6px}
+.circle .c p{color:var(--muted);font-size:.95rem}
+.path{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:30px}
+@media (max-width:760px){.path{grid-template-columns:1fr}}
+.path div{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);min-width:0;position:relative}
+.path div::before{content:"";display:block;width:40px;height:5px;border-radius:5px;background:var(--grad2);margin-bottom:12px}
+.path b{display:block;font-family:var(--display);font-size:1rem}
+.path span{color:var(--muted);font-size:.9rem}
+
+/* Day */
+.day{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media (max-width:860px){.day{grid-template-columns:1fr}}
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.timeline li{display:grid;grid-template-columns:60px 1fr;gap:12px;padding:8px 0 8px 18px;position:relative;min-width:0}
+.timeline li::before{content:"";position:absolute;left:-8px;top:16px;width:13px;height:13px;border-radius:50%;background:var(--card);border:3px solid var(--line)}
+.timeline li.hi::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px rgba(242,177,52,.25)}
+.timeline time{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600;font-size:.92rem}
+.timeline li.hi b{color:var(--magenta)}
+.floor{display:grid;gap:12px;margin-top:14px}
+.floor div{display:flex;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.96rem}
+.floor div i{font-style:normal;flex:none}
+.photo{border-radius:26px;overflow:hidden;aspect-ratio:16/9;max-width:100%;background:var(--grad2);box-shadow:var(--shadow);position:relative;margin-top:36px}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .art{position:absolute;inset:0;width:100%;height:100%}
+.moments{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+@media (max-width:900px){.moments{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.moments{grid-template-columns:1fr}}
+.moment{padding:20px;border-radius:20px;min-width:0;color:#fff;position:relative;overflow:hidden}
+.moment h3{font-size:1.05rem;margin-bottom:6px;color:#fff}
+.moment p{font-size:.92rem;opacity:.92}
+.m1{background:var(--grad)}.m2{background:var(--grad2)}.m3{background:linear-gradient(135deg,#ff6f61,#f2b134)}.m4{background:linear-gradient(135deg,#7b2cbf,#4d8cff)}
+
+/* Categories */
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+@media (max-width:980px){.cats{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:600px){.cats{grid-template-columns:repeat(2,1fr)}}
+.cat{padding:18px 16px;border-radius:18px;border:1px solid var(--line);background:var(--card);font-family:var(--display);font-weight:600;font-size:.95rem;line-height:1.3;min-width:0;display:flex;flex-direction:column;gap:10px}
+.cat .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem}
+.cat small{color:var(--muted);font-weight:400;font-size:.8rem;font-family:var(--body)}
+
+/* Selection */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:n}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{counter-increment:n;padding:24px;border-radius:22px;background:var(--card);border:1px solid var(--line);min-width:0}
+.step::before{content:"0" counter(n);font-family:var(--display);font-weight:800;font-size:1.9rem;color:var(--magenta);display:block;line-height:1;margin-bottom:10px}
+.step b{display:block;font-family:var(--display);font-size:1.05rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.95rem}
+.funnel{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:26px;font-family:var(--display);font-weight:800;font-size:1.25rem}
+.funnel span{padding:12px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.funnel span.g{background:var(--grad-gold);color:var(--gold-ink);border-color:transparent}
+.funnel i{font-style:normal;color:var(--magenta)}
+.prep{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+@media (max-width:640px){.prep{grid-template-columns:1fr}}
+.prep div{display:flex;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;min-width:0}
+.prep div i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--mint);display:grid;place-items:center;flex:none;font-size:.85rem}
+.prep b{display:block;font-family:var(--display);font-size:.98rem}
+.prep span{color:var(--muted);font-size:.9rem}
+
+/* Founders */
+.founders{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:860px){.founders{grid-template-columns:1fr}}
+.founder{display:grid;gap:12px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:16px 16px 22px}
+.founder .ph{aspect-ratio:4/4.3;max-width:100%;border-radius:20px;background:var(--grad2);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:2.6rem;color:#fff;overflow:hidden;position:relative}
+.founder .ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.founder h3{font-size:1.1rem}
+.founder .org{color:var(--magenta);font-weight:600;font-size:.88rem}
+.founder p{color:var(--muted);font-size:.95rem}
+
+/* Enrol */
+.enrol .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+@media (max-width:900px){.enrol .wrap{grid-template-columns:1fr}}
+.pricecard{background:var(--grad2);color:#fff;border-radius:28px;padding:30px;position:sticky;top:88px;box-shadow:var(--shadow);overflow:hidden}
+.pricecard::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12)}
+.pricecard .eyebrow{color:#fff;background:none;-webkit-text-fill-color:#fff;opacity:.9}
+.pricecard .price{font-size:3.2rem;line-height:1}
+.pricecard .price small{font-size:1rem;opacity:.9;font-family:var(--body);font-weight:500}
+.pricecard ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px;position:relative}
+.pricecard li{display:flex;gap:10px;align-items:start;font-size:.97rem}
+.pricecard li::before{content:"✓";font-weight:700;flex:none;color:var(--gold)}
+.pricecard .note{margin-top:18px;font-size:.88rem;opacity:.9;border-top:1px solid rgba(255,255,255,.25);padding-top:14px;position:relative}
+.tabs{display:flex;gap:6px;background:var(--blush);padding:6px;border-radius:999px;width:fit-content;max-width:100%}
+.tabs button{border:0;background:transparent;font-family:var(--display);font-weight:600;font-size:.95rem;padding:10px 18px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--grad);color:#fff}
+form{display:grid;gap:16px;margin-top:22px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:600px){.grid2{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:.9rem;font-weight:600;min-width:0}
+label small{color:var(--muted);font-weight:400}
+input,select,textarea{font:inherit;font-size:1rem;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--fg);width:100%;min-width:0}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--magenta)}
+.check{display:flex;gap:10px;align-items:start;font-weight:500;font-size:.95rem}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--magenta)}
+fieldset{border:1px solid var(--line);border-radius:18px;padding:16px;margin:0;display:grid;gap:14px}
+legend{font-family:var(--display);font-weight:700;padding:0 8px}
+.err{color:#c21e1e;font-size:.9rem;display:none}
+.err.show{display:block}
+.pay{display:none;margin-top:22px;border:2px solid var(--gold);border-radius:24px;padding:24px;background:var(--card)}
+.pay.show{display:block}
+.pay .ref{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:.04em;color:var(--magenta)}
+.bank{display:grid;gap:8px;margin-top:14px}
+.bank div{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px dashed var(--line);padding:8px 0;font-size:.95rem;min-width:0}
+.bank div span{color:var(--muted);flex:none}
+.bank div b{font-variant-numeric:tabular-nums;word-break:break-all;text-align:right}
+.copy{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:8px;font-size:.78rem;padding:4px 8px;cursor:pointer;font-family:var(--body);flex:none}
+.copy:hover{color:var(--magenta);border-color:var(--magenta)}
+.pay .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+
+.howto{display:grid;gap:12px}
+.hstep{display:flex;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.hstep b{width:34px;height:34px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--display);flex:none}
+.hstep strong{display:block;font-family:var(--display);font-weight:600}
+.hstep span{color:var(--muted);font-size:.93rem}
+.regcards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:22px}
+@media (max-width:860px){.regcards{grid-template-columns:1fr}}
+.reg{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.reg h3{font-size:1.1rem}
+.reg p{color:var(--muted);font-size:.93rem;flex:1}
+.reg .btn{width:100%;padding:13px 16px;font-size:.92rem}
+/* Stalls */
+.stalls{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:980px){.stalls{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.stalls{grid-template-columns:1fr}}
+.stall{padding:22px;border-radius:22px;border:1px solid var(--line);background:var(--card);min-width:0}
+.stall .price{font-size:1.7rem;margin-top:10px;color:var(--magenta)}
+.stall p{color:var(--muted);font-size:.93rem;margin-top:6px}
+
+/* Venue */
+.venue{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+@media (max-width:860px){.venue{grid-template-columns:1fr}}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.vcard ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
+.vcard li{margin:6px 0}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:var(--display)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--magenta);font-weight:800}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px;max-width:70ch}
+
+/* Footer */
+footer{padding-block:48px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+@media (max-width:760px){footer .wrap{grid-template-columns:1fr}}
+footer b{color:var(--fg)}
+.wa-float{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;background:#25d366;color:#07301a;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;display:flex;gap:8px;align-items:center;box-shadow:0 10px 24px rgba(0,0,0,.2);font-family:var(--display)}
+.wa-float svg{width:22px;height:22px}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s;z-index:50}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.top{background:#2b001c;border-bottom:0}
+.top nav a.link{color:#f3d0e2}.top nav a.link:hover{color:#f3d58a}
+.brand{color:#fff}
+.brand .logo{height:44px;border-radius:0}
+.idband{background:#2b001c;padding-block:10px 30px;position:relative}
+.idband::after{content:"";position:absolute;left:0;right:0;bottom:-36px;height:36px;background:linear-gradient(#2b001c,transparent);pointer-events:none}
+.idband .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.idband img{width:min(560px,92%);display:block}
+.idband b{font-family:var(--display);font-weight:800;font-size:clamp(1.2rem,2.8vw,1.75rem);letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-top:6px}
+.idband span{color:#f3d58a;font-size:clamp(.9rem,1.8vw,1.05rem);letter-spacing:.03em}
+.idband small{color:#fff;opacity:.7;font-size:.9rem;margin-top:2px}
+.hero h1 em{color:var(--violet)}
+/* The Fashion Code feature */
+.fc{background:#2b001c;color:#fff;overflow:hidden}
+.fc-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+@media (max-width:860px){.fc-grid{grid-template-columns:1fr}}
+.cover{position:relative;aspect-ratio:3/4;max-width:100%;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);transform:rotate(-2deg);background:#3a0a2a}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.cover .mast{position:absolute;top:16px;left:0;right:0;text-align:center;font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2.3rem);letter-spacing:.14em;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.cover .ctag{position:absolute;top:calc(16px + clamp(1.5rem,3.4vw,2.3rem) + 10px);left:0;right:0;text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#f3d58a;font-weight:600}
+.cover .cline{position:absolute;left:18px;right:18px;bottom:18px;font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.2;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.fc h2{color:#fff}
+.fc .lead{color:#f5dbe9}
+.fc-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.fc-list li{display:flex;gap:10px;color:#fff}
+.fc-list li::before{content:"✦";color:#f3d58a}
+.btn-gold{background:var(--grad-gold);color:#3a2500}
+
+.cg{background:#2b001c;color:#fff;overflow:hidden}
+.cg-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+@media (max-width:860px){.cg-grid{grid-template-columns:1fr}}
+.cg-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.4;max-width:100%;box-shadow:0 30px 60px -24px rgba(0,0,0,.8);border:3px solid #f3d58a}
+.cg-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.cg h2{color:#fff;font-size:clamp(2rem,4.4vw,3.2rem)}
+.cg .role{color:#f3d58a;font-weight:600;margin-top:8px;font-size:1.05rem}
+.cg-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.cg-list li{display:flex;gap:12px;color:#f5dbe9}
+.cg-list li::before{content:"✦";color:#f3d58a;flex:none}
+
+/* Header style D: logo recoloured to blend into the page (plum on light, gold on dark) */
+.lg-dk{display:none !important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lg-lt{display:none !important}:root:not([data-theme="light"]) .lg-dk{display:block !important}}
+:root[data-theme="dark"] .lg-lt{display:none !important}
+:root[data-theme="dark"] .lg-dk{display:block !important}
+.top{background:color-mix(in srgb,var(--bg) 88%,transparent) !important;border-bottom:1px solid var(--line) !important}
+.top nav a.link{color:var(--muted) !important}.top nav a.link:hover{color:var(--magenta) !important}
+.brand{color:var(--fg) !important}
+.brand .logo{height:42px;width:auto}
+.idband{background:transparent !important;padding-block:26px 6px !important}
+.idband::after{display:none !important}
+.idband .idlogo{width:min(520px,90%);height:auto}
+.idband b{color:var(--fg) !important}
+.idband span{color:#9a6b1c !important;font-weight:600}
+.idband small{color:var(--muted) !important;opacity:1 !important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .idband span{color:#f3d58a !important}}
+:root[data-theme="dark"] .idband span{color:#f3d58a !important}
+.idband .wrap::after{content:"";display:block;width:160px;height:1px;margin-top:16px;background:linear-gradient(90deg,transparent,#c9a24a,transparent)}
+
+/* Chief guest: editorial layout */
+.cg2{background:linear-gradient(180deg,var(--peach),var(--bg));position:relative}
+.cg2-head{display:flex;align-items:center;gap:18px;margin-bottom:34px}
+.cg2-kicker{font-family:var(--display);font-weight:600;font-size:.8rem;letter-spacing:.32em;text-transform:uppercase;color:#9a6b1c}
+.cg2-rule{flex:1;height:1px;background:linear-gradient(90deg,#c9a24a,transparent)}
+.cg2-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+@media (max-width:900px){.cg2-grid{grid-template-columns:1fr;gap:36px}}
+.cg2-gallery{margin:0;display:grid;grid-template-columns:1fr .42fr;gap:14px;min-width:0}
+.cg2-main{border-radius:240px 240px 18px 18px;overflow:hidden;aspect-ratio:4/5;max-width:100%;box-shadow:0 30px 60px -30px rgba(43,0,28,.55);outline:1px solid #c9a24a;outline-offset:8px}
+.cg2-main img,.cg2-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.cg2-main img{object-position:50% 18%}
+.cg2-side{display:grid;gap:14px;align-content:end;padding-bottom:6px}
+.cg2-thumb{border-radius:14px;overflow:hidden;aspect-ratio:3/4;max-width:100%;box-shadow:0 18px 34px -22px rgba(43,0,28,.55)}
+.cg2-thumb:first-child img{object-position:50% 15%}
+.cg2-thumb:last-child img{object-position:50% 10%}
+.cg2-text{min-width:0}
+.cg2 h2{font-size:clamp(2.2rem,4.6vw,3.4rem);color:var(--fg);letter-spacing:-.015em}
+.cg2-role{color:#9a6b1c;font-weight:600;margin-top:8px;letter-spacing:.04em}
+.cg2-intro{color:var(--muted);margin-top:18px;font-size:1.08rem;max-width:56ch}
+.cg2-facts{margin:26px 0 0;border-top:1px solid var(--line)}
+.cg2-facts div{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.cg2-facts dt{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:#9a6b1c;font-weight:600;padding-top:3px}
+.cg2-facts dd{margin:0;color:var(--fg)}
+.cg2-quote{margin:24px 0 0;padding:4px 0 4px 18px;border-left:3px solid #c9a24a;font-family:var(--display);font-weight:500;font-size:1.12rem;color:var(--fg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cg2-kicker,:root:not([data-theme="light"]) .cg2-role,:root:not([data-theme="light"]) .cg2-facts dt{color:#e9c770}}
+:root[data-theme="dark"] .cg2-kicker,:root[data-theme="dark"] .cg2-role,:root[data-theme="dark"] .cg2-facts dt{color:#e9c770}
+
+.top nav{gap:16px}
+.top nav a.link,.top .btn,.brand span{white-space:nowrap}
+@media (max-width:1240px){.top nav a.link[href="#recognition"],.top nav a.link[href="#community"],.top nav a.link[href="#day"]{display:none}}
+
+.frame .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%;z-index:1}
+.frame::after{z-index:2;background:linear-gradient(180deg,transparent 55%,rgba(42,14,46,.7) 100%) !important}
+.frame .cap-top{top:auto;bottom:22px;left:auto;right:22px;max-width:46%;text-align:right;z-index:3}
+@media (max-width:900px){.frame .cap-top{max-width:none;left:22px}}
+.cap-k{display:block;font-family:var(--body);font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:#f3d58a;font-weight:600;margin-bottom:4px}
+.frame{outline:1px solid #c9a24a;outline-offset:6px}
+
+/* Founder portraits: matching studio backdrop */
+.founder .ph{aspect-ratio:4/5;background:#ecdbe6;color:transparent}
+.founder .ph img{object-position:50% 12%}
+.founder{padding:14px 14px 22px}
+.founder h3{margin-top:4px}
+
+.about-grid{grid-template-columns:1fr !important;max-width:820px}
+.cg2-main{border-radius:240px 240px 18px 18px;background:#1b0d0b}
+.cg2-main img{object-position:50% 20%}
+.cg2-thumb{background:#1b0d0b}
+.cg2-thumb:first-child img{object-position:50% 25%}
+.cg2-thumb:last-child img{object-position:50% 30%}
+.cg2-wide{margin-top:44px;border-radius:24px;overflow:hidden;aspect-ratio:21/8;max-width:100%;box-shadow:0 30px 60px -34px rgba(43,0,28,.6);background:#1b0d0b}
+.cg2-wide img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.frame .hero-photo{object-position:50% 18%}
+
+.cg2-grid{align-items:start !important}
+.cg2-gallery{position:sticky;top:96px}
+@media (max-width:900px){.cg2-gallery{position:static}}
+
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:1}
+.photo .art,.frame .art{display:none}
+
+/* ================= BLACK & GOLD THEME ================= */
+:root{
+  --bg:#0a0806 !important; --fg:#f3e9d6 !important; --muted:#b9a98a !important; --line:#2e261a !important;
+  --magenta:#d4af37 !important; --violet:#e6c76a !important; --coral:#c9973a !important; --gold:#d4af37 !important; --gold-ink:#1a1206 !important;
+  --blush:#14100b !important; --lav:#120f0a !important; --peach:#100d09 !important; --mint:#13100a !important; --card:#15110c !important;
+  --shadow:0 24px 50px -28px rgba(0,0,0,.9) !important;
+  --grad:linear-gradient(135deg,#f5d77f 0%,#c9973a 55%,#a87a22 100%) !important;
+  --grad2:linear-gradient(135deg,#e9c870 0%,#b8892b 100%) !important;
+  --grad-gold:linear-gradient(135deg,#f7dc8a,#c9973a) !important;
+  --display:"Playfair Display",Georgia,serif !important; --body:"Inter",system-ui,sans-serif !important;
+  color-scheme:dark !important;
+}
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(212,175,55,.10),transparent 60%),radial-gradient(900px 500px at -10% 40%,rgba(212,175,55,.06),transparent 60%),#0a0806 !important;color:var(--fg)}
+.washes{display:none !important}
+h1,h2,h3{font-family:var(--display);letter-spacing:0;font-weight:700}
+h1{font-weight:800}
+.hero h1 em,.grad-text{color:#e6c76a !important;font-style:italic}
+.eyebrow{color:#d4af37 !important;letter-spacing:.24em}
+.lead{color:var(--muted)}
+/* logo: gold version on black */
+.lg-lt{display:none !important}.lg-dk{display:block !important}
+.top{background:rgba(10,8,6,.88) !important;border-bottom:1px solid #2e261a !important}
+.brand,.brand span{color:#f3e9d6 !important;font-family:var(--display)}
+.top nav a.link{color:#b9a98a !important}.top nav a.link:hover{color:#d4af37 !important}
+.idband span{color:#d4af37 !important}.idband b{color:#f3e9d6 !important}.idband small{color:#b9a98a !important}
+.idband .wrap::after{background:linear-gradient(90deg,transparent,#d4af37,transparent) !important}
+/* buttons */
+.btn-primary,.btn-gold{background:var(--grad);color:#1a1206 !important;box-shadow:0 12px 28px -14px rgba(212,175,55,.6)}
+.btn-ghost{background:transparent;border-color:#5a4a2c;color:#f3e9d6}
+.btn-ghost:hover{border-color:#d4af37;color:#d4af37}
+/* sections */
+.band,.band-peach,.about,.cg2{background:linear-gradient(180deg,#0f0c08,#0a0806) !important}
+section{border-top:1px solid rgba(212,175,55,.08)}
+.marquee{background:linear-gradient(90deg,#b8892b,#f5d77f,#b8892b);color:#1a1206}
+.chip{background:#15110c;border-color:#3a2f1e;box-shadow:none;color:#f3e9d6}
+.pain,.panel,.crit,.circle .c,.path div,.step,.cat,.stall,.vcard,.vm-card,.reg,.hstep,.founder,.flow div,.floor div,.prep div,.funnel span{background:#15110c !important;border-color:#2e261a !important;color:#f3e9d6}
+.panel.hi{background:linear-gradient(#15110c,#15110c) padding-box,var(--grad-gold) border-box !important}
+.pain .ic,.crit i,.cat .ic,.circle .c .ic{background:#1f1910 !important;color:#d4af37}
+.benefits li i{background:#1f1910;color:#d4af37}
+.benefits li.gold i,.tag.gold,.funnel span.g{background:var(--grad-gold) !important;color:#1a1206 !important}
+.tag,.tag.violet{background:#1f1910 !important;color:#d4af37 !important;border:1px solid #3a2f1e}
+.flow div::before,.hstep b{background:var(--grad);color:#1a1206}
+.step::before{color:#d4af37}
+.steps{grid-template-columns:repeat(5,1fr) !important}
+@media (max-width:1000px){.steps{grid-template-columns:repeat(3,1fr) !important}}
+@media (max-width:640px){.steps{grid-template-columns:1fr !important}}
+.timeline{border-left-color:#3a2f1e}.timeline li::before{background:#0a0806;border-color:#3a2f1e}
+.timeline li.hi::before{background:#d4af37;border-color:#d4af37;box-shadow:0 0 0 4px rgba(212,175,55,.2)}
+.moment{background:#15110c !important;border:1px solid #3a2f1e;color:#f3e9d6}
+.moment h3{color:#d4af37}
+.stage{background:#15110c;border-color:#3a2f1e}
+.count div{background:#1f1910}.count b{color:#d4af37}
+.frame{outline-color:#d4af37}
+.pricecard{background:linear-gradient(160deg,#1a140c,#0f0b07) !important;border:1px solid #6b5426;color:#f3e9d6}
+.pricecard .price{color:#e6c76a}
+.pricecard::after{background:rgba(212,175,55,.08)}
+.bank div{border-bottom-color:#3a2f1e}
+.copy{background:#15110c;border-color:#3a2f1e;color:#d4af37}
+input,select,textarea{background:#15110c;border-color:#3a2f1e;color:#f3e9d6}
+details{border-bottom-color:#2e261a}summary::after{color:#d4af37}
+.fc{background:#0d0a07 !important;border-top:1px solid #3a2f1e;border-bottom:1px solid #3a2f1e}
+.fc-list li::before{color:#d4af37}
+.cover{background:#1a140c;outline:1px solid #d4af37;outline-offset:6px}
+.cg2-kicker,.cg2-role,.cg2-facts dt{color:#d4af37 !important}
+.cg2-facts,.cg2-facts div{border-color:#2e261a !important}
+.cg2-quote{border-left-color:#d4af37;color:#f3e9d6}
+.cg2-main{outline-color:#d4af37}
+.founder .ph{background:#1f1910 !important}
+.founder .org{color:#d4af37}
+.belief{background:#15110c;border-left-color:#d4af37;color:#f3e9d6}
+.movement{color:#e6c76a !important;font-style:italic}
+footer{border-top-color:#2e261a;color:#b9a98a}footer b{color:#f3e9d6}
+.wa-float{box-shadow:0 10px 24px rgba(0,0,0,.6)}
+::selection{background:#d4af37;color:#1a1206}
+.cover .mast{white-space:nowrap;font-size:clamp(1.15rem,2.5vw,1.8rem) !important;letter-spacing:.08em !important}
+.cover .ctag{top:calc(16px + clamp(1.15rem,2.5vw,1.8rem) + 14px) !important}
+.fc .lead{color:#c9b991 !important}
+.prep > div > div,.floor > div > div{background:transparent !important;border:0 !important;padding:0 !important;box-shadow:none !important}
+.prep div i{background:#1f1910 !important;color:#d4af37}
+
+/* gold icons instead of emoji */
+.lotus{width:26px;height:22px;color:#d4af37;display:block}
+.ic .lotus,.benefits i .lotus{margin:auto}
+.cat .ic,.circle .c .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:transparent !important;border:1px solid #5a4a2c}
+.circle .c .ic{margin-bottom:12px}
+.benefits li.gold i{background:transparent !important;border:1px solid #6b5426;display:grid;place-items:center}
+.benefits li.gold i .lotus{width:20px;height:17px}
+.num{font-family:var(--display);font-style:italic;font-weight:700;color:#d4af37 !important;background:transparent !important;border:1px solid #5a4a2c;border-radius:50%;display:grid;place-items:center;font-size:1.05rem}
+.pain .ic.num{width:46px;height:46px;font-size:1.15rem}
+.crit i.num{width:42px;height:42px}
+.floor div{align-items:center}
+.floor .dia{width:8px;height:8px;background:#d4af37;transform:rotate(45deg);flex:none;margin:0 6px}
+.prep div i{color:#d4af37 !important;border:1px solid #5a4a2c}
+.cg2-main img{object-position:50% 25%}
+.cg2-thumb:first-child img{object-position:40% 30%}
+.cg2-thumb:last-child img{object-position:50% 22%}
+.frame .hero-photo{object-position:50% 20%}
+
+/* gold floral corners */
+.fl{position:relative;overflow:hidden}
+.fl::before,.fl::after{content:"";position:absolute;top:0;width:min(360px,34vw);aspect-ratio:1;background:url(img/floral-corner.png) top left/contain no-repeat;opacity:.5;pointer-events:none;z-index:0;display:block !important}
+.fl::before{left:0}
+.fl::after{right:0;transform:scaleX(-1)}
+.fl > *{position:relative;z-index:1}
+.idband.fl::before,.idband.fl::after{width:min(300px,28vw);opacity:.65;height:auto;bottom:auto;background-color:transparent !important}
+.fl-low::before,.fl-low::after{top:auto;bottom:0;transform:scaleY(-1)}
+.fl-low::after{transform:scale(-1,-1)}
+.idband.fl::after{left:auto !important;right:0 !important;bottom:auto !important;height:auto !important;background:url(img/floral-corner.png) top left/contain no-repeat !important}
+.idband.fl::before{right:auto !important;bottom:auto !important}
+@media (max-width:700px){.fl::before,.fl::after{width:150px;opacity:.35}}
+
+/* ===== 21 Nov round ===== */
+.ab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media (max-width:900px){.ab-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.ab-grid{grid-template-columns:1fr}}
+.ab{background:#15110c;border:1px solid #2e261a;border-radius:20px;padding:24px 22px;min-width:0;transition:border-color .2s}
+.ab:hover{border-color:#6b5426}
+.ab .num{width:42px;height:42px;font-size:1rem}
+.ab h3{margin-top:14px;font-size:1.12rem;color:#f3e9d6}
+.ab p{margin-top:8px;color:var(--muted);font-size:.94rem}
+.prog h3{margin-bottom:14px}
+.pg{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid #2e261a}
+.pg:first-of-type{border-top:1px solid #2e261a}
+.pg-k{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:#d4af37;font-weight:600}
+.pg b{font-family:var(--display);font-weight:600;font-size:1.08rem;color:#f3e9d6}
+@media (max-width:600px){.pg{grid-template-columns:1fr;gap:4px}}
+.cg-more{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;margin-top:64px}
+@media (max-width:900px){.cg-more{grid-template-columns:1fr}}
+.cgm{display:grid;grid-template-columns:230px 1fr;gap:26px;background:#15110c;border:1px solid #2e261a;border-radius:24px;padding:22px;min-width:0}
+@media (max-width:600px){.cgm{grid-template-columns:1fr}}
+.cgm-ph{position:relative;border-radius:140px 140px 16px 16px;overflow:visible;aspect-ratio:4/5;outline:1px solid #d4af37;outline-offset:6px;max-width:260px}
+.cgm-ph>img:first-child{width:100%;height:100%;object-fit:cover;object-position:50% 12%;border-radius:140px 140px 16px 16px;display:block}
+.cgm-inset{position:absolute;right:-14px;bottom:-14px;width:44%;aspect-ratio:1;object-fit:cover;object-position:50% 15%;border-radius:50%;border:3px solid #0a0806;outline:1px solid #d4af37}
+.cgm-tx{min-width:0}
+.cgm h3{font-size:1.6rem;color:#f3e9d6}
+.cgm .cg2-facts div{grid-template-columns:84px 1fr}
+.cgm .cg2-quote{font-size:1rem}
+.cgm-tba{grid-template-columns:1fr;align-content:center;text-align:center}
+.cgm-mono{margin:0 auto;width:180px;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#2a2114,#120e09)}
+.cgm-mono span{font-family:var(--display);font-size:5rem;font-style:italic;color:#e6c76a;line-height:1}
+.cgm-mono .lotus{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);width:40px;height:34px}
+.cgm-note{color:var(--muted);margin-top:10px}
+.frame .hero-photo{object-position:50% 40%}
+#chief-guest .founder .ph .mono{color:#e6c76a;font-family:var(--display);font-style:italic;font-size:5rem;font-weight:700}
+#chief-guest .founder{align-content:start}
+#chief-guest .founder .ph img{object-position:50% 0 !important}
+#chief-guest .founder .ph{background:radial-gradient(circle at 50% 35%,#2a2114,#120e09) !important}
+footer .wrap{grid-template-columns:1.2fr 1fr 1fr !important}
+@media (max-width:900px){footer .wrap{grid-template-columns:1fr !important}}
+.f-org{margin-top:12px;display:grid;gap:2px}
+.f-org>a{color:#d4af37;font-weight:600;text-decoration:none}
+.f-org a:hover{text-decoration:underline}
+.f-org span,.f-org span a{color:#b9a98a;text-decoration:none}
+
+/* ===== lead form ===== */
+.lead-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+@media (max-width:900px){.lead-grid{grid-template-columns:1fr;gap:28px}}
+.lead-points{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;color:#f3e9d6}
+.lead-points li{display:flex;align-items:center;gap:12px}
+.lead-points .dia{width:8px;height:8px;background:#d4af37;transform:rotate(45deg);flex:none}
+.lead-form{background:#15110c;border:1px solid #3a2f1e;border-radius:24px;padding:26px;display:grid;gap:14px;min-width:0;box-shadow:0 24px 50px -28px rgba(0,0,0,.9)}
+.lf-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:600px){.lf-row{grid-template-columns:1fr}.lead-form{padding:20px}}
+.lead-form label{display:grid;gap:6px;font-size:.86rem;font-weight:600;color:#e6c76a;letter-spacing:.02em;min-width:0}
+.lead-form label small{color:#8f8168;font-weight:500}
+.lead-form input:not([type=checkbox]),.lead-form select,.lead-form textarea{width:100%;font:inherit;font-size:1rem;font-weight:400;color:#f3e9d6;background:#0f0c08;border:1px solid #3a2f1e;border-radius:12px;padding:12px 14px;min-width:0}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:none;border-color:#d4af37;box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+.lead-form ::placeholder{color:#6f6450}
+.lf-consent{display:flex !important;grid-template-columns:none;align-items:flex-start;gap:10px !important;color:#b9a98a !important;font-weight:400 !important;font-size:.85rem !important}
+.lf-consent input{margin-top:3px;accent-color:#d4af37;flex:none;width:18px !important;height:18px;padding:0 !important}
+.lead-form label small{display:inline !important;margin:0 0 0 4px}
+.lf-consent span{flex:1;min-width:0}
+.lf-err{color:#ff9a8a;font-size:.9rem;margin:0}
+.lead-form .btn{justify-self:start;border:0;cursor:pointer}
+.lead-form .btn:disabled{opacity:.6;cursor:wait}
+.lf-done h3{color:#e6c76a;font-size:1.4rem}
+.lf-done p{color:#b9a98a;margin-top:8px}.lf-done a{color:#d4af37}
+.lead-sec{border-top:1px solid rgba(212,175,55,.08)}
+
+/* Chief guest cards: hover polish (lift, gold edge, slow photo zoom, light sweep, inner frame) */
+#chief-guest .founder{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .5s,box-shadow .5s}
+#chief-guest .founder:hover{transform:translateY(-8px);border-color:rgba(212,175,55,.65) !important;box-shadow:0 30px 60px -30px rgba(212,175,55,.45),0 0 0 1px rgba(212,175,55,.15)}
+#chief-guest .founder .ph img{filter:saturate(.9) brightness(.96);transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
+#chief-guest .founder:hover .ph img{transform:scale(1.06);filter:saturate(1.08) brightness(1.03)}
+#chief-guest .founder .ph::before{content:"";position:absolute;inset:10px;border:1px solid rgba(230,199,106,0);border-radius:14px;z-index:2;pointer-events:none;transition:border-color .5s,inset .5s}
+#chief-guest .founder:hover .ph::before{inset:14px;border-color:rgba(230,199,106,.55)}
+#chief-guest .founder .ph::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(243,213,138,.22) 50%,transparent 65%);transform:translateX(-130%);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+#chief-guest .founder:hover .ph::after{transform:translateX(130%)}
+#chief-guest .founder h3{transition:color .4s}
+#chief-guest .founder:hover h3{color:#e6c76a}
+#chief-guest .founder .org{transition:letter-spacing .5s}
+#chief-guest .founder:hover .org{letter-spacing:.03em}
+/* "Coming soon" box for the guest still to be confirmed */
+#chief-guest .founder .ph.soon{background:radial-gradient(circle at 50% 40%,#2e2416,#110d08 70%) !important;outline:1px dashed rgba(212,175,55,.35);outline-offset:-12px}
+#chief-guest .founder .soon-txt{position:relative;z-index:3;font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(1.7rem,2.6vw,2.3rem);letter-spacing:.02em;color:#e6c76a;text-align:center;line-height:1.1;padding:0 16px;transition:transform .6s cubic-bezier(.2,.7,.2,1),text-shadow .6s}
+#chief-guest .founder .soon-txt::before,#chief-guest .founder .soon-txt::after{content:"✦";display:block;font-size:.8rem;font-style:normal;color:#d4af37;opacity:.7;margin:10px 0}
+#chief-guest .founder:hover .soon-txt{transform:scale(1.06);text-shadow:0 0 24px rgba(230,199,106,.45)}
+@media (prefers-reduced-motion:reduce){#chief-guest .founder,#chief-guest .founder *,#chief-guest .founder .ph::before,#chief-guest .founder .ph::after{transition:none !important}#chief-guest .founder:hover,#chief-guest .founder:hover .ph img,#chief-guest .founder:hover .soon-txt{transform:none}}
+
+/* ================= MOTION & HOVER (site-wide) =================
+   Adds movement only: no colours, sizes or layout change. Uses the separate `translate`/`scale`
+   properties so it never fights the existing `transform` values (e.g. the tilted magazine cover). */
+@keyframes fx-up{from{opacity:0;translate:0 30px;filter:blur(8px)}to{opacity:1;translate:0 0;filter:blur(0)}}
+@keyframes fx-down{from{opacity:0;translate:0 -14px}to{opacity:1;translate:0 0}}
+@keyframes fx-zoom{from{opacity:0;scale:1.06}to{opacity:1;scale:1}}
+@keyframes fx-wipe{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+@keyframes fx-kb{from{scale:1.35;filter:blur(10px)}to{scale:1.06;filter:blur(0)}}
+@keyframes fx-drift{from{scale:1.06;translate:0 0}to{scale:1.12;translate:-1.5% -1%}}
+@keyframes fx-twinkle{0%,100%{opacity:.25;translate:0 0}50%{opacity:.8;translate:0 -14px}}
+@keyframes fx-sway{from{rotate:-1.5deg}to{rotate:1.5deg}}
+@keyframes fx-glow{0%,100%{box-shadow:0 12px 28px -14px rgba(212,175,55,.55)}50%{box-shadow:0 14px 40px -8px rgba(212,175,55,.9)}}
+@keyframes fx-pop{0%{scale:1}40%{scale:1.18;color:#fff1c2}100%{scale:1}}
+@keyframes fx-shine{from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes fx-ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 0 0 16px rgba(37,211,102,0)}}
+@keyframes fx-float{from{translate:0 0}to{translate:-24px 18px}}
+@keyframes fx-fade{from{opacity:0}to{opacity:1}}
+
+/* Page load: header, logo band and hero arrive in sequence */
+.top{animation:fx-down .9s cubic-bezier(.16,1,.3,1) both}
+.idband .wrap > *{animation:fx-up 1.3s cubic-bezier(.16,1,.3,1) both}
+.idband .wrap > :nth-child(3){animation-delay:.18s}
+.idband .wrap > :nth-child(4){animation-delay:.3s}
+.idband .wrap > :nth-child(5){animation-delay:.42s}
+.hero .wrap > div:first-child > *{animation:fx-up 1.3s cubic-bezier(.16,1,.3,1) both}
+.hero .wrap > div:first-child > :nth-child(1){animation-delay:.45s}
+.hero .wrap > div:first-child > :nth-child(2){animation-delay:.65s}
+.hero .wrap > div:first-child > :nth-child(3){animation-delay:.9s}
+.hero .wrap > div:first-child > :nth-child(4){animation-delay:1.1s}
+.hero .wrap > div:first-child > :nth-child(5){animation-delay:1.3s}
+/* Hero photo: a gold curtain lifts, then the photo settles from a soft zoom and keeps drifting very slowly */
+.hero .frame{animation:fx-zoom 1.8s cubic-bezier(.16,1,.3,1) .35s both}
+.hero .frame::before{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(180deg,#e6c76a,#a87a22);transform-origin:50% 0;animation:fx-wipe 1.5s cubic-bezier(.76,0,.24,1) .55s both}
+.hero .frame .hero-photo{animation:fx-kb 2.8s cubic-bezier(.16,1,.3,1) .55s both,fx-drift 18s ease-in-out 3.4s infinite alternate}
+.hero .stage{animation:fx-up 1.4s cubic-bezier(.16,1,.3,1) 1.6s both}
+/* Hero: faint gold sparkles drifting behind the content */
+.hero{isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(2px 2px at 8% 22%,#f5d77f,transparent 60%),radial-gradient(1.5px 1.5px at 18% 70%,#e6c76a,transparent 60%),
+  radial-gradient(2px 2px at 32% 12%,#f5d77f,transparent 60%),radial-gradient(1.5px 1.5px at 44% 86%,#d4af37,transparent 60%),
+  radial-gradient(2px 2px at 57% 40%,#f5d77f,transparent 60%),radial-gradient(1.5px 1.5px at 66% 8%,#e6c76a,transparent 60%),
+  radial-gradient(2px 2px at 78% 64%,#f5d77f,transparent 60%),radial-gradient(1.5px 1.5px at 90% 28%,#d4af37,transparent 60%),
+  radial-gradient(2px 2px at 96% 82%,#f5d77f,transparent 60%),radial-gradient(1.5px 1.5px at 4% 92%,#e6c76a,transparent 60%);
+  animation:fx-twinkle 7s ease-in-out infinite}
+/* Gold floral corners sway gently */
+.fl::before,.fl::after{animation:fx-sway 9s ease-in-out infinite alternate}
+.fl::after{animation-delay:-4.5s}
+/* Main "Nominate" buttons breathe with a soft gold glow */
+.top .btn-primary,.hero .btn-primary{animation:fx-glow 3.2s ease-in-out 2.4s infinite}
+/* Countdown digits pop when they change */
+.count b.fx-tick{animation:fx-pop .5s cubic-bezier(.16,1,.3,1)}
+/* Gold light sliding across the italic line of the headline */
+.hero h1 em{background:linear-gradient(100deg,#e6c76a 35%,#fff1c2 50%,#e6c76a 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:fx-shine 6s linear 1.4s infinite}
+
+/* Scroll reveal (classes are added by the small script at the end of the page) */
+.fx-rv{opacity:0;translate:0 44px;scale:.98;filter:blur(8px);transition:opacity 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),translate 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),scale 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),filter 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s) !important}
+.fx-rv.fx-in{opacity:1;translate:0 0;scale:1;filter:blur(0)}
+/* Section headings rise out of an invisible line */
+.fx-rv.fx-h{clip-path:inset(0 0 100% 0);translate:0 .6em;scale:1;transition:opacity 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),translate 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),clip-path 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),filter 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s) !important}
+.fx-rv.fx-h.fx-in{clip-path:inset(0 0 0 0)}
+/* Small gold labels open up their letter spacing */
+.fx-rv.fx-eb{letter-spacing:.6em;scale:1;transition:opacity 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),translate 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s),letter-spacing 1.6s cubic-bezier(.16,1,.3,1) var(--d,0s),filter 1.3s cubic-bezier(.16,1,.3,1) var(--d,0s) !important}
+.fx-rv.fx-eb.fx-in{letter-spacing:.24em}
+/* Photos: a gold curtain lifts off and the picture settles from a zoom */
+.fx-rv.fx-img{opacity:1;filter:none;scale:1;translate:0 30px;position:relative}
+.fx-rv.fx-img::before{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;background:linear-gradient(180deg,#e6c76a,#a87a22);transform-origin:50% 0;transition:transform 1.4s cubic-bezier(.76,0,.24,1) calc(var(--d,0s) + .1s)}
+.fx-rv.fx-img.fx-in::before{transform:scaleY(0)}
+.fx-rv.fx-img img{scale:1.3;transition:scale 2.2s cubic-bezier(.16,1,.3,1) calc(var(--d,0s) + .3s) !important}
+.fx-rv.fx-img.fx-in img{scale:1}
+/* Portraits inside cards settle from a zoom as the card arrives */
+.fx-rv .ph img{scale:1.2;transition:scale 2s cubic-bezier(.16,1,.3,1) calc(var(--d,0s) + .2s) !important}
+.fx-rv.fx-in .ph img{scale:1}
+
+/* Cards follow the mouse: slight 3D tilt and a gold spotlight under the pointer (mouse only, added by script) */
+.fx-tilt{position:relative}
+.fx-tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;mix-blend-mode:screen;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(230,199,106,.16),transparent 45%);transition:opacity .4s}
+.fx-tilt:hover::after{opacity:1}
+.fx-tilt:not(.fx-rv):hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px) !important;transition:transform .2s ease-out,border-color .45s,box-shadow .45s !important}
+
+/* Gold reading-progress line under the header (browsers that support scroll timelines) */
+@supports (animation-timeline:scroll()){
+  .top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#a87a22,#f5d77f,#d4af37);transform-origin:0 50%;transform:scaleX(0);animation:fx-progress linear both;animation-timeline:scroll(root)}
+  @keyframes fx-progress{to{transform:scaleX(1)}}
+}
+
+/* Header links: gold underline grows from the centre */
+.top nav a.link{position:relative;transition:color .3s}
+.top nav a.link::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:#d4af37;transform:scaleX(0);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.top nav a.link:hover::after{transform:scaleX(1)}
+
+/* Buttons: lift, deeper glow and a light sweep */
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,filter .3s,border-color .3s,color .3s}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.38) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.btn:hover{transform:translateY(-3px)}
+.btn:hover::after{transform:translateX(120%)}
+.btn:active{transform:translateY(0)}
+.btn-primary:hover,.btn-gold:hover{box-shadow:0 18px 36px -14px rgba(212,175,55,.75)}
+.btn-ghost:hover{box-shadow:0 14px 30px -18px rgba(212,175,55,.6)}
+.btn-wa:hover{box-shadow:0 18px 36px -14px rgba(37,211,102,.6)}
+
+/* Floating WhatsApp button: soft pulse ring */
+.wa-float{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;animation:fx-ring 2.8s ease-out 2s infinite}
+.wa-float:hover{transform:translateY(-3px) scale(1.04)}
+
+/* Cards: lift, gold edge and glow */
+.pain,.ab,.vm-card,.crit,.circle .c,.path > div,.flow > div,.step,.cat,.stall,.vcard,.reg,.hstep,.moment,.panel,.cgm,.prep > div,.floor > div,.founder,.chip{transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .45s,box-shadow .45s}
+.pain:hover,.ab:hover,.vm-card:hover,.crit:hover,.circle .c:hover,.path > div:hover,.flow > div:hover,.step:hover,.cat:hover,.stall:hover,.vcard:hover,.reg:hover,.hstep:hover,.moment:hover,.cgm:hover,.founder:hover{transform:translateY(-6px);border-color:rgba(212,175,55,.6) !important;box-shadow:0 26px 50px -28px rgba(212,175,55,.42),0 0 0 1px rgba(212,175,55,.12)}
+.panel:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(212,175,55,.38)}
+.prep > div:hover,.floor > div:hover{transform:translateX(6px);border-color:rgba(212,175,55,.5) !important}
+.chip:hover{transform:translateY(-3px);border-color:#d4af37}
+
+/* Icons and numbers inside cards react to the card hover */
+.pain .ic,.crit i,.cat .ic,.circle .c .ic,.ab .num,.benefits li i,.prep div i,.hstep b,.flow > div::before{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .4s}
+.pain:hover .ic,.crit:hover i,.cat:hover .ic,.circle .c:hover .ic,.ab:hover .num,.prep > div:hover i,.hstep:hover b,.benefits li:hover i{transform:rotate(-8deg) scale(1.1);border-color:#d4af37;box-shadow:0 0 0 4px rgba(212,175,55,.12),0 0 22px rgba(212,175,55,.25)}
+.flow > div:hover::before{transform:scale(1.18)}
+.step::before{transition:text-shadow .4s}
+.step:hover::before{text-shadow:0 0 18px rgba(212,175,55,.55)}
+.stall .price{transition:transform .45s cubic-bezier(.2,.7,.2,1);transform-origin:left center}
+.stall:hover .price{transform:scale(1.06)}
+.moment h3,.founder h3,.cgm h3,.reg h3,.ab h3{transition:color .35s}
+.moment:hover h3,.founder:hover h3,.cgm:hover h3,.reg:hover h3,.ab:hover h3{color:#e6c76a}
+
+/* Photos: slow zoom on hover; the magazine cover straightens */
+.frame .hero-photo,.photo img,.cover img,.cg2-main img,.cg2-thumb img,.cg2-wide img,.founder .ph img{transition:transform 1s cubic-bezier(.2,.7,.2,1),filter 1s}
+.frame:hover .hero-photo,.photo:hover img,.cg2-main:hover img,.cg2-thumb:hover img,.cg2-wide:hover img,.founder:hover .ph img{transform:scale(1.05)}
+.cover{transition:transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .7s}
+.cover:hover{transform:rotate(0deg) scale(1.02);box-shadow:0 40px 70px -24px rgba(212,175,55,.3)}
+.pricecard{transition:border-color .5s,box-shadow .5s}
+.pricecard:hover{border-color:#d4af37;box-shadow:0 30px 60px -30px rgba(212,175,55,.4)}
+.pricecard::after{animation:fx-float 9s ease-in-out infinite alternate}
+
+/* Lists, timeline, programme, FAQ */
+.timeline li{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.timeline li::before{transition:border-color .35s,box-shadow .35s}
+.timeline li:hover{transform:translateX(6px)}
+.timeline li:hover::before{border-color:#d4af37;box-shadow:0 0 0 4px rgba(212,175,55,.2)}
+.pg{transition:padding-left .35s cubic-bezier(.2,.7,.2,1),background-color .35s}
+.pg:hover{padding-left:10px;background-color:rgba(212,175,55,.04)}
+.benefits li{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.benefits li:hover{transform:translateX(4px)}
+summary{transition:color .3s}
+summary:hover{color:#e6c76a}
+summary::after{transition:transform .35s}
+summary:hover::after{transform:scale(1.25)}
+details[open] p{animation:fx-up .5s cubic-bezier(.2,.7,.2,1) both}
+.marquee:hover .track{animation-play-state:paused}
+input,select,textarea{transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+.copy{transition:color .25s,border-color .25s,transform .25s}
+.copy:hover{transform:translateY(-1px)}
+
+/* Visitors who ask their device for less motion get the page without any of this */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .fx-rv{opacity:1 !important;translate:none !important;filter:none !important;clip-path:none !important}
+  .hero .frame::before,.fx-img::before{display:none !important}
+  .hero h1 em{-webkit-text-fill-color:#e6c76a}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="lotus" viewBox="0 0 48 40"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 5c5.5 6.5 6.5 15 0 25c-6.5-10-5.5-18.5 0-25z"/>
+    <path d="M24 30c-3.5-8.5-10-13-17.5-13c1 7.5 7.5 13 17.5 13z"/>
+    <path d="M24 30c3.5-8.5 10-13 17.5-13c-1 7.5-7.5 13-17.5 13z"/>
+    <path d="M13 14.5c-1-3 0-6 2-8.5"/><path d="M35 14.5c1-3 0-6-2-8.5"/>
+    <path d="M7 34.5c7 2.2 27 2.2 34 0"/>
+  </g></symbol>
+</defs></svg>
+<div class="washes" aria-hidden="true"><i class="t"></i><i class="a"></i><i class="b"></i><i class="c"></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b2cbf"/><stop offset="1" stop-color="#d81b74"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6f61"/><stop offset="1" stop-color="#f2b134"/></linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#e89a1c"/></linearGradient>
+    <!-- A woman raising a trophy: used behind the hero and the day section -->
+    <symbol id="lady" viewBox="0 0 400 600">
+      <g fill="url(#gGold)">
+        <path d="M296 44h72l-7 40c-4 16-14 26-29 26s-25-10-29-26z"/>
+        <rect x="322" y="108" width="20" height="24" rx="4"/>
+        <rect x="306" y="130" width="52" height="12" rx="4"/>
+        <path d="M296 50c-14 2-24 12-22 26s12 20 24 20" fill="none" stroke="url(#gGold)" stroke-width="7"/>
+        <path d="M368 50c14 2 24 12 22 26s-12 20-24 20" fill="none" stroke="url(#gGold)" stroke-width="7"/>
+      </g>
+      <g fill="#fff">
+        <path d="M232 262c22-44 52-88 86-128l16 14c-30 44-54 86-72 130z"/>
+        <circle cx="196" cy="166" r="38"/>
+        <circle cx="232" cy="142" r="22"/>
+        <path d="M152 236c20-16 68-16 88 0 24 22 34 64 40 128 6 74 6 136-10 206H122c-16-70-16-132-10-206 6-64 16-106 40-128z"/>
+        <path d="M118 312c-34 64-56 150-44 258 32-44 66-78 100-120-22-44-44-96-56-138z" opacity=".75"/>
+        <path d="M250 330c14 46 20 100 12 160-12-24-26-44-42-66 10-30 20-62 30-94z" opacity=".5"/>
+      </g>
+      <g fill="#fff" opacity=".9">
+        <circle cx="70" cy="90" r="5"/><circle cx="110" cy="40" r="3"/><circle cx="350" cy="200" r="4"/><circle cx="380" cy="260" r="3"/><circle cx="40" cy="200" r="3"/><circle cx="330" cy="330" r="5"/>
+        <path d="M60 140l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M360 160l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M90 420l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span>WoW Tara Shakti Awards 2027</span></a>
+    <nav>
+      <a class="link" href="#about">About</a>
+      <a class="link" href="#chief-guest">Chief guests</a>
+      <a class="link" href="#recognition">Recognition</a>
+      <a class="link" href="#evening">The awards</a>
+      <a class="link" href="#community">Community</a>
+      <a class="link" href="#day">The day</a>
+      <a class="link" href="#stalls">Stalls</a>
+      <a class="btn btn-primary" href="#enrol">Nominate · ₹4,999</a>
+    </nav>
+  </div>
+</header>
+<div class="idband fl">
+  <div class="wrap">
+    <img class="idlogo lg-lt" src="img/wowtara-logo-plum.png" alt="WoW Tara Global Experiences – Curating Moments. Creating Legacies."><img class="idlogo lg-dk" src="img/wowtara-logo-gold.png" alt="">
+    <b>Shakti Awards 2027</b>
+    <span>In association with Thincubator LLP and The Fashion Code</span>
+    <small>Bengaluru · 6 February 2027</small>
+  </div>
+</div>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">WoW Tara Shakti Awards 2027 · Saturday 6 February</div>
+      <h1>Bengaluru's 100 women achievers. <em>Will your name be on that stage?</em></h1>
+      <p class="lead">Shakti Awards 2027 honours 100 women across 10 categories, chosen by a jury from 500 nominations. One stage, 500–600 women achievers in the room, and a community that stays with you all year.</p>
+      <div class="chips">
+        <span class="chip"><b>100</b> awardees</span>
+        <span class="chip"><b>10</b> categories</span>
+        <span class="chip"><b>500</b> nominations only</span>
+        <span class="chip"><b>₹4,999</b> to nominate</span>
+        <span class="chip">Featured in <b>The Fashion Code</b></span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-primary" href="#enrol">Nominate yourself</a>
+        <a class="btn btn-ghost" href="#enrol" data-tab="her">Nominate a woman you admire</a>
+        <a class="btn btn-ghost" href="#get-details">Get the details</a>
+        <a class="btn btn-wa" id="wa-hero" href="#" target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+    </div>
+    <div class="visual">
+      <div class="frame">
+        <svg class="art" viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="440" fill="url(#gA)"/>
+          <circle cx="330" cy="80" r="140" fill="#ff6f61" opacity=".35"/>
+          <circle cx="60" cy="400" r="120" fill="#f2b134" opacity=".3"/>
+          <use href="#lady" x="40" y="20" width="360" height="540" opacity=".95"/>
+        </svg>
+        <img class="hero-photo" src="img/hero-group.jpg" alt="Women awardees celebrating with their trophies on the Shakti Awards stage">
+        <div class="cap cap-top"><span class="cap-k">6 February 2027</span>100 women achievers<small>Trisara Events Venue, Sahakarnagar</small></div>
+      </div>
+      <aside class="stage" aria-label="Nominations close">
+        <div class="k">Nominations close</div>
+        <div class="big">30 December 2026</div>
+        <div class="count" id="count" aria-live="polite">
+          <div><b id="c-d">--</b><small>days</small></div>
+          <div><b id="c-h">--</b><small>hrs</small></div>
+          <div><b id="c-m">--</b><small>min</small></div>
+          <div><b id="c-s">--</b><small>sec</small></div>
+        </div>
+        <div class="counter" id="live-counter" hidden></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Recognition</span><span>Community</span><span>Growth</span><span>Celebration</span><span>100 women of Bengaluru</span><span>6 February 2027</span><span>Featured in The Fashion Code</span><span>Recognition</span><span>Community</span><span>Growth</span><span>Celebration</span><span>100 women of Bengaluru</span><span>6 February 2027</span><span>Featured in The Fashion Code</span></div></div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      
+        <h2>WoW Tara Global Experiences</h2>
+        <p class="lead" style="margin-top:14px">Born from a shared vision of bringing people, cultures, creativity and communities together through meaningful and memorable experiences.</p>
+        <p style="margin-top:14px;color:var(--muted)">An initiative from the combined strengths of <b style="color:var(--fg)">World of Wellness by Vinaya Karthik Rao</b> and <b style="color:var(--fg)">Trisara Events by Mangalya Gowda</b>. Trisara's expertise in curating exceptional event experiences meets World of Wellness's philosophy of human connection, creativity and holistic wellbeing.</p>
+        <p style="margin-top:14px;color:var(--muted)">WoW Tara envisions prestigious awards, cultural festivals, music experiences, culinary celebrations, international cultural exchanges and community-driven initiatives.</p>
+        <p class="belief">Events should not merely be celebrated. They should create lasting impact.</p>
+      </div>
+    </div>
+
+    <div class="center" style="margin-top:72px">
+      <div class="eyebrow">WoW Tara Shakti Awards 2027</div>
+      <h2>Celebrating her resilience, courage and success</h2>
+      <p class="lead" style="margin-top:14px">A landmark celebration of women who are creating change, breaking barriers and inspiring generations through courage, leadership, entrepreneurship and excellence. An anticipated gathering of 500–600 women entrepreneurs and achievers from diverse professional backgrounds.</p>
+    </div>
+
+    <div class="vm">
+      <div class="vm-card">
+        <span class="tag">Our vision</span>
+        <p>To build an empowered ecosystem where women's achievements are recognised, their voices amplified, and their collective strength transformed into opportunities for growth, collaboration and social impact.</p>
+      </div>
+      <div class="vm-card">
+        <span class="tag violet">Our mission</span>
+        <p>To move beyond a one-day awards ceremony and nurture a sustainable, year-long community of women achievers through:</p>
+        <ul>
+          <li>Knowledge-sharing sessions and mentorship</li>
+          <li>Leadership and entrepreneurial development</li>
+          <li>Networking and collaborative opportunities</li>
+          <li>Expert interactions and industry connections</li>
+          <li>Community initiatives and meaningful engagements</li>
+        </ul>
+      </div>
+      <div class="vm-card">
+        <span class="tag gold">The Shakti experience</span>
+        <p>Inspiring success stories, distinguished award recognitions, thought-provoking panel discussions, entrepreneurial conversations, cultural experiences and business collaborations.</p>
+      </div>
+    </div>
+
+    <blockquote class="movement">Shakti is not just about recognising success. It is about creating a movement where one woman's success inspires another woman's beginning.</blockquote>
+  </div>
+</section>
+
+<section class="fl" id="founders">
+  <div class="wrap">
+    <div class="eyebrow">The women behind Shakti</div>
+    <h2>Built by women who have done it</h2>
+    <div class="founders" style="margin-top:32px">
+      <div class="founder">
+        <div class="ph">VK<img src="img/vinaya.jpg" alt="Vinaya Karthik Rao"></div>
+        <h3>Vinaya Karthik Rao</h3>
+        <div class="org">WoWTara · World of Wellness</div>
+        <p>Founder. Music therapist and counselling psychologist, building wellness into the way women work.</p>
+      </div>
+      <div class="founder">
+        <div class="ph">MG<img src="img/mangalya.jpg" alt="Mangalya Gowda"></div>
+        <h3>Mangalya Gowda</h3>
+        <div class="org">WoWTara · Trisara Events</div>
+        <p>Founder and event host. 18 years in corporate sales and marketing, and more than 300 events across North Bengaluru.</p>
+      </div>
+      <div class="founder">
+        <div class="ph">VN<img src="img/vaishali.jpg" alt="Dr. Vaishali R. Nikam"></div>
+        <h3>Dr. Vaishali R. Nikam</h3>
+        <div class="org">Thincubator · The Fashion Code</div>
+        <p>Founder of Thincubator, MD and Editor-in-Chief of The Fashion Code, and a startup mentor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">If any of this sounds like you</div>
+    <h2>You have done the work. The recognition is overdue.</h2>
+    <div class="pains" style="margin-top:30px">
+      <div class="pain"><div class="ic num">I</div><h3>Invisible</h3><p>Years of work, a business that runs, clients who trust you. And still, nobody outside your circle knows your name.</p></div>
+      <div class="pain"><div class="ic num">II</div><h3>Burning out</h3><p>You run everything yourself, on empty. Growth feels like more hours, not more help.</p></div>
+      <div class="pain"><div class="ic num">III</div><h3>Stuck</h3><p>Same revenue, same problems, every year. You know something has to change but not what.</p></div>
+      <div class="pain"><div class="ic num">IV</div><h3>The only one</h3><p>The only woman in most rooms you walk into. You want to meet the others who are building too.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fl band" id="recognition">
+  <div class="wrap">
+    <div class="eyebrow">Awardee benefits</div>
+    <h2>What every Shakti awardee receives</h2>
+    <p class="lead" style="margin-top:14px">One hundred women, selected by the jury from 500 nominations, are honoured on the Shakti stage before 500+ entrepreneurs, business leaders and distinguished guests.</p>
+    <div class="ab-grid">
+      <div class="ab"><span class="num">I</span><h3>Prestigious Award &amp; Trophy</h3><p>A distinguished Shakti Awards 2027 trophy and certificate recognising your achievements, contributions and professional journey.</p></div>
+      <div class="ab"><span class="num">II</span><h3>Grand Stage Felicitation</h3><p>Special recognition and felicitation on the Shakti Awards platform before an audience of 500+ entrepreneurs, business leaders and distinguished guests.</p></div>
+      <div class="ab"><span class="num">III</span><h3>International Magazine Feature</h3><p>Your achievements and success story featured in a Special Edition of The Fashion Code, International Magazine.</p></div>
+      <div class="ab"><span class="num">IV</span><h3>Complimentary Masterclass by Thincubator LLP</h3><p>Exclusive access to a free masterclass designed to enhance entrepreneurial capabilities, business knowledge and professional growth.</p></div>
+      <div class="ab"><span class="num">V</span><h3>Entrepreneurial Networking</h3><p>Opportunities to connect and collaborate with 500+ entrepreneurs, business owners, industry leaders and professionals.</p></div>
+      <div class="ab"><span class="num">VI</span><h3>Shakti Community Membership</h3><p>Eligibility to subscribe to the Shakti entrepreneurial community through a special discounted annual membership offering.</p></div>
+      <div class="ab"><span class="num">VII</span><h3>Exclusive Cohort Programs</h3><p>Eligibility to participate in curated cohort-based learning, business development and collaborative growth initiatives by Thincubator LLP.</p></div>
+      <div class="ab"><span class="num">VIII</span><h3>Business Visibility &amp; Promotion</h3><p>Opportunities to showcase your brand, expertise and entrepreneurial journey across Shakti's promotional and community platforms.</p></div>
+      <div class="ab"><span class="num">IX</span><h3>Year-Round Engagement</h3><p>Opportunities to participate in knowledge-sharing sessions, networking meets, expert interactions and community-led initiatives.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fl fc" id="fashion-code">
+  <div class="wrap fc-grid">
+    <div class="cover">
+      <img src="img/hero.jpg" alt="">
+      <div class="mast">THE FASHION CODE</div>
+      <div class="ctag">Special Edition · WoW Tara Shakti Awards 2027</div>
+      <div class="cline">100 women achievers of Bengaluru</div>
+    </div>
+    <div>
+      <div class="eyebrow" style="color:#f3d58a">For every awardee</div>
+      <h2>Your success story, in an international magazine.</h2>
+      <p class="lead" style="margin-top:14px">The success stories of Shakti awardees will be featured in a Special Edition of <b style="color:#fff">The Fashion Code</b>, an international magazine by <b style="color:#fff">Thincubator LLP</b>.</p>
+      <ul class="fc-list">
+        <li>Your journey told in a Special Edition celebrating women achievers</li>
+        <li>Credibility you can share with clients, partners, investors and family</li>
+        <li>Recognition that lasts long after the day</li>
+      </ul>
+      <div class="cta"><a class="btn btn-gold" href="#enrol">Nominate now · ₹4,999</a></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band-peach" id="criteria">
+  <div class="wrap">
+    <div class="eyebrow">How the jury decides</div>
+    <h2>Six things the jury looks for</h2>
+    <p class="lead" style="margin-top:14px">You do not need a big company or a famous name. You need real work with real impact.</p>
+    <div class="criteria" style="margin-top:30px">
+      <div class="crit"><i class="num">I</i><div><b>Professional excellence</b><span>The quality and consistency of your work</span></div></div>
+      <div class="crit"><i class="num">II</i><div><b>Achievement</b><span>Milestones reached against the odds</span></div></div>
+      <div class="crit"><i class="num">III</i><div><b>Innovation</b><span>A new way of doing something in your field</span></div></div>
+      <div class="crit"><i class="num">IV</i><div><b>Leadership</b><span>The people you have built, mentored or moved</span></div></div>
+      <div class="crit"><i class="num">V</i><div><b>Ethical practice</b><span>How you treat customers, staff and suppliers</span></div></div>
+      <div class="crit"><i class="num">VI</i><div><b>Measurable impact</b><span>Numbers, lives or communities that changed</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <div class="eyebrow">The community</div>
+    <h2>The awards are one day. <span class="grad-text">The circle is all year.</span></h2>
+    <p class="lead" style="margin-top:14px">Every confirmed nominee is invited into Shakti Circle, a WhatsApp-first community of Bengaluru women in business that keeps working long after the trophies go home.</p>
+    <div class="circle">
+      <div class="c"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div><h3>Monthly area meetups</h3><p>Meet women who build near you, in your part of Bengaluru, every month.</p></div>
+      <div class="c"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div><h3>Workshops in Kannada and English</h3><p>Practical sessions on business basics, numbers and growth, in the language you think in.</p></div>
+      <div class="c"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div><h3>Mentors and peer circles</h3><p>Founders a few steps ahead of you, and peers at the same stage, in small groups that stay in touch.</p></div>
+      <div class="c"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div><h3>Buyer–seller connections</h3><p>Members buy from members first. Suppliers, clients and collaborators inside the circle.</p></div>
+      <div class="c"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div><h3>Features on Shakti's channels</h3><p>Your story, your product and your milestones shared with the whole community and beyond.</p></div>
+      <div class="c"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div><h3>Thincubator cohort</h3><p>Nominees and awardees are eligible for Thincubator's startup cohort: mentoring, structure and investor readiness.</p></div>
+    </div>
+    <div class="path" aria-label="Growth path">
+      <div><b>Mindset</b><span>Start wherever you are</span></div>
+      <div><b>Mission</b><span>Get clear on what you are building</span></div>
+      <div><b>Business basics</b><span>Legal, compliance, systems</span></div>
+      <div><b>Numbers</b><span>Pricing, margins, cash</span></div>
+      <div><b>Growth</b><span>Customers, team, scale</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="day">
+  <div class="wrap">
+    <div class="eyebrow">6 February 2027 · 11 AM – 8 PM</div>
+    <h2>A growth day with recognition all through it</h2>
+    <p class="lead" style="margin-top:14px">Walk in with a real business problem. Walk out with answers, contacts and your name on the stage.</p>
+    <div class="day" style="margin-top:36px">
+      <div class="prog">
+        <h3>The programme</h3>
+        <div class="pg"><span class="pg-k">Keynote</span><b>Strategic Business Transformation</b></div>
+        <div class="pg"><span class="pg-k">Panel discussion</span><b>From Vision to Venture: creating profitable and scalable businesses</b></div>
+        <div class="pg"><span class="pg-k">Panel discussion</span><b>Beyond Burnout: balancing ambition, relationships and inner well-being</b></div>
+        <div class="pg"><span class="pg-k">Masterclass</span><b>Legal compliance for women entrepreneurs</b></div>
+        <div class="pg"><span class="pg-k">Shakti Awards</span><b>Presented by chief guests <span id="guests">Sivasri Skandaprasad, Hema N and Meenakshi</span></b></div>
+        <div class="pg"><span class="pg-k">All day</span><b>Networking, business stalls and the photo wall</b></div>
+      </div>
+      <div>
+        <h3>On the floor all day</h3>
+        <div class="floor">
+          <div><i class="dia"></i>Business showcase stalls from women-led brands</div>
+          <div><i class="dia"></i>Pitch corner with Thincubator and investors <span style="color:var(--muted)">(to be confirmed)</span></div>
+          <div><i class="dia"></i>Speed mentoring and buyer–seller tables</div>
+          <div><i class="dia"></i>Personal branding studio and photo wall</div>
+          <div><i class="dia"></i>Rooted enterprise showcase: handloom, craft and food founders</div>
+          <div><i class="dia"></i>Clinic tables: legal and CA, schemes and funding, AI and digital</div>
+        </div>
+        <div class="panel" style="margin-top:22px">
+          <span class="tag violet">Dress code</span>
+          <p style="margin-top:10px">Festive formal. Wear the saree as a statement, the jewellery you bought yourself, or whatever makes you feel like the founder you are. The photo wall is waiting.</p>
+        </div>
+      </div>
+    </div>
+    <div class="photo">
+      <svg class="art" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="800" height="450" fill="url(#gB)"/>
+        <circle cx="120" cy="100" r="160" fill="#d81b74" opacity=".35"/>
+        <circle cx="700" cy="380" r="200" fill="#7b2cbf" opacity=".3"/>
+        <use href="#lady" x="80" y="40" width="300" height="450" opacity=".9"/>
+        <use href="#lady" x="420" y="60" width="280" height="420" opacity=".55"/>
+      </svg>
+      <img src="img/floor.jpg" alt="A chief guest presents an award on the Shakti stage as women applaud">
+    </div>
+    <div class="moments">
+      <div class="moment m1"><h3>Drape lab</h3><p>Saree as statement: drapes, weaver stories and the women behind the looms.</p></div>
+      <div class="moment m2"><h3>My first self-purchase</h3><p>Jewellery as ownership. Bring the piece you bought with your own money and the story behind it.</p></div>
+      <div class="moment m3"><h3>Food founders</h3><p>Stalls run by women who built a brand out of a home kitchen.</p></div>
+      <div class="moment m4"><h3>Thincubator cohort</h3><p>Nominees and awardees can apply for Thincubator's startup cohort. Bring the one-liner that sells your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="wrap">
+    <div class="eyebrow">10 categories · 10 awardees each</div>
+    <h2>Find the category that is yours</h2>
+    <div class="cats" style="margin-top:30px">
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Infrastructure &amp; Real Estate<small>Builders, developers, consultants</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Food &amp; Hospitality<small>Restaurants, cloud kitchens, catering, hotels</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Tourism, Travel &amp; Experiences<small>Travel, tours, experiences</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Healthcare &amp; Holistic Wellness<small>Clinics, therapy, fitness, wellness</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Fashion, Lifestyle &amp; Luxury<small>Design, apparel, jewellery, beauty</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Business, Innovation &amp; Professional Services<small>Consulting, tech, finance, legal</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Events &amp; Experiential Spaces<small>Events, venues, experiences</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Education &amp; Mentorship<small>Schools, coaching, training, mentoring</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Arts, Culture &amp; Creative Expression<small>Artists, performers, creators, media</small></div>
+      <div class="cat"><div class="ic"><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true"><use href="#lotus"/></svg></div>Social Impact &amp; Community Leadership<small>NGOs, community builders, changemakers</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-peach" id="how">
+  <div class="wrap">
+    <div class="eyebrow">How selection works</div>
+    <h2>From nomination to the stage</h2>
+    <div class="funnel" aria-label="500 nominations, jury review, 100 awardees">
+      <span>500 nominations</span><i>→</i><span>Jury review</span><i>→</i><span class="g">100 awardees</span>
+    </div>
+    <div class="steps" style="margin-top:30px">
+      <div class="step"><b>Pay and nominate</b><p>Transfer ₹4,999, then fill the form for yourself or a woman you admire and attach the screenshot.</p></div>
+      <div class="step"><b>Send your story</b><p>Our team confirms on WhatsApp and collects anything else the jury needs: photos and proof of work.</p></div>
+      <div class="step"><b>Jury review</b><p>The jury scores every nomination on the six criteria above.</p></div>
+      <div class="step"><b>Awards registration</b><p>Nominees selected by the jury are informed and complete their awards registration.</p></div>
+      <div class="step"><b>6 February</b><p>Every nominee is announced. 100 awardees collect their trophy on stage.</p></div>
+    </div>
+    <h3 style="margin-top:36px">What to keep ready after you nominate</h3>
+    <div class="prep">
+      <div><i><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true" style="width:16px;height:14px"><use href="#lotus"/></svg></i><div><b>A short profile</b><span>Who you are, what you built, in 150 words</span></div></div>
+      <div><i><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true" style="width:16px;height:14px"><use href="#lotus"/></svg></i><div><b>Two or three photographs</b><span>One portrait, one of you at work</span></div></div>
+      <div><i><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true" style="width:16px;height:14px"><use href="#lotus"/></svg></i><div><b>Proof of work</b><span>Press, client names, numbers, awards, anything that shows impact</span></div></div>
+      <div><i><svg class="lotus" viewBox="0 0 48 40" aria-hidden="true" style="width:16px;height:14px"><use href="#lotus"/></svg></i><div><b>Your 60-second story</b><span>For your moment on stage and your media coverage</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="fl cg2" id="chief-guest">
+  <div class="wrap">
+    <div class="eyebrow">Chief guests</div>
+    <h2>The women presenting the awards</h2>
+    <div class="founders" style="margin-top:32px">
+      <div class="founder">
+        <div class="ph"><img src="img/sivasri-cg.jpg" alt="Smt. Sivasri Skandaprasad"></div>
+        <h3>Smt. Sivasri Skandaprasad</h3>
+        <div class="org">Entrepreneur · Founder, Ahuti</div>
+        <p>Carnatic vocalist and Bharatanatyam dancer, Sangeet Natak Akademi Yuva Puraskar awardee, reviving India's 64 traditional art forms.</p>
+      </div>
+      <div class="founder">
+        <div class="ph"><img src="img/hema-cg.jpg" alt="Smt. Hema N"></div>
+        <h3>Smt. Hema N</h3>
+        <div class="org">Educator · TEDx speaker · Author</div>
+        <p>Assistant Professor at RV Institute of Legal Studies, anchor and columnist, and Mrs Karnataka runner-up at VogueStar India.</p>
+      </div>
+      <div class="founder">
+        <div class="ph soon"><span class="soon-txt">Coming soon</span></div>
+        <div class="org">Chief guest</div>
+        <p>Profile to be announced.</p>
+      </div>
+    </div>
+    <div class="cta"><a class="btn btn-primary" href="#enrol">Be on the stage with them · Nominate</a></div>
+  </div>
+</section>
+
+
+
+<section class="fl lead-sec" id="get-details">
+  <div class="wrap lead-grid">
+    <div>
+      <div class="eyebrow">Not ready to nominate yet?</div>
+      <h2>Get the details on WhatsApp</h2>
+      <p class="lead" style="margin-top:14px">Leave your name and number. Our team will send you the categories, the selection process and the payment details, and answer your questions personally.</p>
+      <ul class="lead-points">
+        <li><i class="dia"></i>A call or message from the Shakti team, no spam</li>
+        <li><i class="dia"></i>Help choosing the right category</li>
+        <li><i class="dia"></i>Nominations close 30 December 2026</li>
+      </ul>
+    </div>
+    <form class="lead-form" id="lead-form" novalidate>
+      <div class="lf-row">
+        <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+        <label>WhatsApp number<input name="mobile" required inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" maxlength="14"></label>
+      </div>
+      <div class="lf-row">
+        <label><span>Email <small>(optional)</small></span><input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+        <label>Area / city<input name="area" placeholder="e.g. Hebbal, Bengaluru"></label>
+      </div>
+      <label>I'm interested in
+        <select name="interest" required>
+          <option value="">Choose one</option>
+          <option>Nominating myself</option>
+          <option>Nominating a woman I admire</option>
+          <option>Booking a stall (₹30,000)</option>
+          <option>Co-sponsor with LED promotion (₹50,000)</option>
+          <option>Sponsorship (Powered By / Associate)</option>
+          <option>Just finding out more</option>
+        </select>
+      </label>
+      <label><span>Business or profession <small>(optional)</small></span><input name="business" placeholder="What you do"></label>
+      <label><span>Anything you'd like to ask? <small>(optional)</small></span><textarea name="message" rows="2" placeholder="Your question"></textarea></label>
+      <label class="lf-consent"><input type="checkbox" name="consent" required checked><span>I agree to be contacted by the Shakti Awards team on WhatsApp and phone.</span></label>
+      <p class="lf-err" id="lf-err" role="alert" hidden></p>
+      <button class="btn btn-primary" type="submit" id="lf-btn">Get the details</button>
+      <div class="lf-done" id="lf-done" hidden>
+        <h3>Thank you. We'll be in touch soon.</h3>
+        <p>Our team will message you on WhatsApp shortly. Ready now? <a href="#enrol">Nominate here</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="fl enrol band" id="enrol">
+  <div class="wrap">
+    <aside class="pricecard">
+      <div class="eyebrow">Nomination fee</div>
+      <div class="price">₹4,999 <small>per nominee</small></div>
+      <ul>
+        <li>Your name announced on stage, 6 February</li>
+        <li>Considered by the jury for one of 100 awards</li>
+        <li>Business Challenges &amp; Solutions workshop</li>
+        <li>All panels, networking and stalls</li>
+        <li>Eligible for the Thincubator cohort</li>
+        <li>A year in Shakti Circle</li>
+        <li>Awardees featured in The Fashion Code Special Edition</li>
+      </ul>
+      <div class="note">Nominations close 30 December 2026 or when 500 are in, whichever is first. Pay by bank transfer or UPI, then attach the screenshot in the form. Our team confirms on WhatsApp.</div>
+    </aside>
+    <div>
+      <div class="eyebrow">Register now</div>
+      <h2>Two steps. Five minutes.</h2>
+      <div class="howto" style="margin-top:22px">
+        <div class="hstep"><b>1</b><div><strong>Transfer the fee</strong><span>₹4,999 for a nomination, ₹30,000 for a stall, ₹50,000 to co-sponsor with LED screen promotion. Use your name as the payment remark.</span></div></div>
+        <div class="hstep"><b>2</b><div><strong>Fill the form and attach the screenshot</strong><span>Your details, your story and the payment screenshot go into one Google Form. The jury reads from it directly.</span></div></div>
+      </div>
+      <div class="panel" style="margin-top:22px">
+        <span class="tag gold">Bank details</span>
+        <div class="bank" id="bank"></div>
+        <p id="bank-note" style="color:var(--muted);font-size:.9rem;margin-top:12px">Account details will appear here once confirmed by the organisers.</p>
+      </div>
+      <div class="regcards">
+        <div class="reg">
+          <span class="tag">For you</span>
+          <h3>Nominate yourself</h3>
+          <p>₹4,999 · your details, category, area, achievements and the payment screenshot.</p>
+          <a class="btn btn-primary" id="form-self-link" href="#" target="_blank" rel="noopener">Open the nomination form</a>
+        </div>
+        <div class="reg">
+          <span class="tag violet">For her</span>
+          <h3>Nominate a woman you admire</h3>
+          <p>₹4,999 · your details, hers, why she should be recognised, and the payment screenshot. She must know.</p>
+          <a class="btn btn-primary" id="form-her-link" href="#" target="_blank" rel="noopener">Open the nominate-her form</a>
+        </div>
+        <div class="reg">
+          <span class="tag gold">For businesses</span>
+          <h3>Register a stall · ₹30,000</h3>
+          <p>Your brand on the floor from 11 AM to 8 PM in front of 500 women. Or ₹50,000 to co-sponsor with LED screen promotion. Business details, what you will show, and the payment screenshot.</p>
+          <a class="btn btn-ghost" id="form-stall-link" href="#" target="_blank" rel="noopener">Open the stall form</a>
+        </div>
+      </div>
+      <div id="embed" hidden style="margin-top:22px"></div>
+      <p id="preview-note" hidden style="margin-top:14px;font-size:.88rem;color:var(--muted)">Preview: the Google Forms are not connected yet. Once the links are set, the buttons open them.</p>
+      <div class="cta" style="margin-top:22px"><a class="btn btn-wa" id="wa-help" href="#" target="_blank" rel="noopener">Stuck? Ask on WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="stalls">
+  <div class="wrap">
+    <div class="eyebrow">For businesses</div>
+    <h2>Put your product in front of 500 women in one day</h2>
+    <p class="lead" style="margin-top:14px">Stalls run 11 AM to 8 PM, with time between sessions to meet nominees, awardees, speakers and sponsors.</p>
+    <div class="stalls" style="margin-top:28px">
+      <div class="stall"><span class="tag">Stall</span><div class="price">₹30,000</div><p>A branded stall on the floor for the whole day, with passes for your stall team.</p></div>
+      <div class="stall"><span class="tag violet">Co-sponsor + LED promotion</span><div class="price">₹50,000</div><p>Co-sponsor status for your brand, promoted on the main LED screen through the day. This tier replaces a physical stall.</p></div>
+      <div class="stall"><span class="tag gold">Sponsorship</span><div class="price" style="font-size:1.2rem;margin-top:16px">Powered By · Associate</div><p>Lead the day with your brand. Ask us for the deck.</p></div>
+    </div>
+    <div class="cta"><a class="btn btn-primary" id="stall-cta" href="#enrol">Register a stall</a><a class="btn btn-wa" id="wa-stall" href="#" target="_blank" rel="noopener">Ask about stalls on WhatsApp</a></div>
+  </div>
+</section>
+
+<section class="band" id="venue">
+  <div class="wrap">
+    <div class="eyebrow">Venue</div>
+    <h2>Trisara Events Venue, Sahakarnagar</h2>
+    <div class="venue" style="margin-top:28px">
+      <div class="vcard">
+        <h3>Getting there</h3>
+        <ul>
+          <li>Bellary Road, Byatarayanapura, Sahakarnagar, Bengaluru 560092</li>
+          <li>On the airport road side of North Bengaluru, about 20 minutes from Hebbal flyover</li>
+          <li>Parking available at the venue; valet on the day</li>
+          <li>Doors open 11:00 AM. Registration desk at the entrance with your name on the list</li>
+        </ul>
+        <div class="cta" style="margin-top:18px"><a class="btn btn-ghost" href="https://www.google.com/maps/search/Trisara+Events+Venue+Sahakarnagar+Bengaluru" target="_blank" rel="noopener">Open in Google Maps</a></div>
+      </div>
+      <div class="vcard">
+        <h3>Presented by</h3>
+        <p style="margin-top:10px"><b>WoWTara</b> and <b>Thincubator</b>.</p>
+        <p style="margin-top:14px;color:var(--muted)">WoWTara brings together Trisara Events and World of Wellness, with more than 300 events hosted in North Bengaluru. Thincubator is a startup incubator and mentoring platform. Shakti Awards 2027 is their flagship celebration of women in business.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="eyebrow">Questions</div>
+    <h2>Before you nominate</h2>
+    <div style="margin-top:24px">
+      <details><summary>Who can be nominated?</summary><p>Women in business and professionals in and around Bengaluru, from early-stage to established, in any of the 10 categories. You can nominate yourself, or nominate a woman you admire with her knowledge.</p></details>
+      <details><summary>What does the ₹4,999 cover?</summary><p>Your nomination and jury review, your name announced on stage, entry to the full day including the Business Challenges &amp; Solutions workshop, all panels and networking, eligibility for the Thincubator cohort, and a place in Shakti Circle after the event.</p></details>
+      <details><summary>Is every nominee an awardee?</summary><p>No. Every nominee is recognised and announced on the day. The jury selects 100 awardees, 10 per category, on the six criteria above.</p></details>
+      <details><summary>Can I attend without nominating?</summary><p>The day is for nominees, awardees and their guests, stall owners and partners. If you want to be in the room, the way in is a nomination.</p></details>
+      <details><summary>What happens after I submit?</summary><p>Your form, with the payment screenshot, lands with the organisers and the jury. Our team confirms on WhatsApp within one working day and tells you what else to send.</p></details>
+      <details><summary>When do nominations close?</summary><p>30 December 2026, or earlier if 500 nominations are reached. After that the jury reviews, and awardees are told before the event.</p></details>
+      <details><summary>How do I pay?</summary><p>By bank transfer or UPI to the organisers' account shown above. Use your name as the payment remark, take a screenshot, and attach it in the form. No payment gateway, no extra charges.</p></details>
+      <details><summary>Can I bring someone?</summary><p>Each awardee gets a +1 guest for the event. Nominees attend the full day themselves.</p></details>
+      <details><summary>What is The Fashion Code feature?</summary><p>The success stories of Shakti awardees will be featured in a Special Edition of The Fashion Code, an international magazine by Thincubator LLP. It is part of the recognition, with no extra step for you beyond sharing your story with our team.</p></details>
+      <details><summary>What should I wear?</summary><p>Festive formal. Sarees, suits, dresses, whatever you feel most yourself in. There is a photo wall and a personal branding studio, so come camera-ready.</p></details>
+      <details><summary>I run a business. Can I have a stall?</summary><p>Yes. About 30 stalls are available at ₹30,000. For ₹50,000 your brand becomes a co-sponsor and is promoted on the LED screen (no physical stall). Register through the stall form above, or message us on WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="fl fl-low">
+  <div class="wrap">
+    <div>
+      <b>WoW Tara Shakti Awards 2027</b><br>Saturday 6 February 2027, 11 AM – 8 PM<br>Trisara Events Venue, Sahakarnagar, Bengaluru<br><br>Presented by WoW Tara Global Experiences with Thincubator LLP and The Fashion Code. Creating Moments. Creating Legacies.
+    </div>
+    <div>
+      <b>Contact</b><br>WhatsApp: <span id="f-wa">+91 ·· ··· ·····</span><br>Email: <span id="f-email">hello@example.com</span><br><br><span id="f-legal">Nomination fees are non-refundable once the jury review begins. Only opted-in nominees appear on the public map, and only their business name, category and area.</span>
+    </div>
+    <div class="f-orgs">
+      <b>Our organisations</b>
+      <div class="f-org"><a href="https://worldofwellness.in" target="_blank" rel="noopener">worldofwellness.in</a><span>Vinaya · <a href="tel:+919686024393">+91 96860 24393</a></span></div>
+      <div class="f-org"><a href="https://trisaraweddingvenue.in" target="_blank" rel="noopener">trisaraweddingvenue.in</a><span>Mangalya · <a href="tel:+919019875256">+91 90198 75256</a></span></div>
+      <div class="f-org"><a href="https://thincubator.in" target="_blank" rel="noopener">thincubator.in</a></div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-.9-1.1-1.2-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.4c.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.3-.9 2.1.1.9.4 1.8 1 2.5 1 1.6 2.4 2.9 4.1 3.7.5.2 1 .4 1.5.5.5.2 1.1.2 1.6.1.6-.2 1.1-.6 1.4-1.1.2-.4.2-.9.1-1.3-.1-.1-.3-.2-.5-.3z"/></svg>Chat</a>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===================== GO-LIVE SETTINGS ===================== */
+const SETTINGS = {
+  // WoWTara's WhatsApp Business number with country code, digits only. The bot answers on this number.
+  WHATSAPP_NUMBER: "919187140587",
+  PUBLIC_EMAIL: "hello@shaktiawards.in",
+  PUBLIC_PHONE: "+91 91871 40587",
+  // Bank details shown before the forms. Fill from WoWTara.
+  BANK: { holder: "WoWTara", account: "", ifsc: "", bank: "", branch: "", upi: "" },
+  // The three Google Forms (viewform links from the Config tab after running shakti-forms-setup.gs). Leave "" for preview mode.
+  FORMS: {
+    self: "https://docs.google.com/forms/d/e/1FAIpQLSdq4wI_7Aq3Y-B_P36_7Kc-2o9soWBniqxPFFl19w4vbt0gjw/viewform",
+    her: "https://docs.google.com/forms/d/e/1FAIpQLSebCdtrbt83y9phkvitEJQHc3OIi6iYBpxPUusWtbWASI8JbA/viewform",
+    stall: "https://docs.google.com/forms/d/e/1FAIpQLSevCLVs3kfubscQnoks1k5Iib4-X__UL7r2cJEuWQ7os8p2pg/viewform",
+  },
+  // true = show each form inside the page (works on the hosted site); false = buttons open the forms in a new tab.
+  EMBED_FORMS: false,
+  // Apps Script web app URL (from shakti-apps-script.gs). Powers the live counter. Leave "" to hide.
+  FEED_ENDPOINT: "",
+  SHOW_COUNT_FROM: 25,
+  // Chief guests are shown only once WoWTara confirms them in writing.
+  SHOW_CHIEF_GUESTS: true,
+  CLOSE_AT: "2026-12-30T23:59:59+05:30"
+};
+/* ============================================================ */
+
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+
+const wa = (text) => `https://wa.me/${SETTINGS.WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+$("#wa-hero").href = wa("Hi! I have a question about Shakti Awards 2027.");
+$("#wa-float").href = wa("Hi! I have a question about Shakti Awards 2027.");
+$("#wa-help").href = wa("Hi! I need help with my Shakti Awards 2027 registration.");
+$("#wa-stall").href = wa("Hi! I want to book a stall at Shakti Awards 2027.");
+$("#f-wa").textContent = SETTINGS.PUBLIC_PHONE;
+$("#f-email").textContent = SETTINGS.PUBLIC_EMAIL;
+if (!SETTINGS.SHOW_CHIEF_GUESTS) $("#guests").textContent = "to be announced";
+
+// Lead form ("Get the details"): saves to the Sheet's Enquiries tab via FEED_ENDPOINT; without it, opens WhatsApp with the details.
+(() => {
+  const f = $("#lead-form"); if (!f) return;
+  const err = $("#lf-err"), btn = $("#lf-btn"), done = $("#lf-done");
+  const qs = new URLSearchParams(location.search);
+  const source = ["utm_source", "utm_medium", "utm_campaign"].map((k) => qs.get(k)).filter(Boolean).join(" / ") || (document.referrer ? new URL(document.referrer).hostname : "direct");
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f).entries());
+    const digits = (d.mobile || "").replace(/\D/g, "").replace(/^(91|0)(?=\d{10}$)/, "");
+    const problem = !d.name?.trim() ? "Please enter your name." : !/^[6-9]\d{9}$/.test(digits) ? "Please enter a valid 10-digit mobile number." : !d.interest ? "Please choose what you're interested in." : !f.consent.checked ? "Please tick the consent box so we can contact you." : "";
+    if (problem) { err.textContent = problem; err.hidden = false; return; }
+    err.hidden = true; btn.disabled = true; btn.textContent = "Sending…";
+    const payload = { action: "enquiry", name: d.name.trim(), mobile: "+91" + digits, email: d.email || "", area: d.area || "", interest: d.interest, business: d.business || "", message: d.message || "", source };
+    if (SETTINGS.FEED_ENDPOINT) {
+      try { await fetch(SETTINGS.FEED_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) }); } catch {}
+    } else {
+      window.open(wa(`Hi! Please send me the details of Shakti Awards 2027.\nName: ${payload.name}\nMobile: ${payload.mobile}\nInterested in: ${payload.interest}${payload.area ? "\nArea: " + payload.area : ""}${payload.business ? "\nBusiness: " + payload.business : ""}${payload.message ? "\nQuestion: " + payload.message : ""}`), "_blank", "noopener");
+    }
+    [...f.querySelectorAll("label,.lf-row,#lf-btn")].forEach((el) => (el.hidden = true));
+    done.hidden = false;
+    if (window.fbq) fbq("track", "Lead"); if (window.gtag) gtag("event", "generate_lead");
+  });
+})();
+
+// Countdown to the close of nominations.
+const closeAt = new Date(SETTINGS.CLOSE_AT).getTime();
+function tick() {
+  let d = Math.max(0, closeAt - Date.now());
+  const days = Math.floor(d / 864e5); d -= days * 864e5;
+  const h = Math.floor(d / 36e5); d -= h * 36e5;
+  const m = Math.floor(d / 6e4); d -= m * 6e4;
+  const s = Math.floor(d / 1e3);
+  $("#c-d").textContent = days; $("#c-h").textContent = String(h).padStart(2, "0");
+  $("#c-m").textContent = String(m).padStart(2, "0"); $("#c-s").textContent = String(s).padStart(2, "0");
+}
+tick(); setInterval(tick, 1000);
+
+// Live counter, once the feed is configured and the count is worth showing.
+if (SETTINGS.FEED_ENDPOINT) {
+  fetch(`${SETTINGS.FEED_ENDPOINT}?action=count`).then((r) => r.json()).then((j) => {
+    if (j && j.count >= SETTINGS.SHOW_COUNT_FROM) { $("#live-counter").textContent = `${j.count} of 500 nominations in`; $("#live-counter").hidden = false; }
+  }).catch(() => {});
+}
+
+// Ad source (UTM tags, click ids) is passed into every form as a hidden pre-filled answer when the form has a "Source" question.
+const qs = new URLSearchParams(location.search);
+const SOURCE = ["utm_source","utm_medium","utm_campaign","utm_content","fbclid","gclid"].filter((k) => qs.get(k)).map((k) => `${k}=${qs.get(k)}`).join("&") || "direct";
+
+const toast = (t) => { const el = $("#toast"); el.textContent = t; el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 1800); };
+
+// Bank details with copy buttons.
+const B = SETTINGS.BANK;
+const rows = [["Account name", B.holder], ["Account number", B.account], ["IFSC", B.ifsc], ["Bank", B.bank], ["Branch", B.branch], ["UPI ID", B.upi]].filter(([, v]) => v);
+if (B.account || B.upi) {
+  $("#bank-note").hidden = true;
+  $("#bank").innerHTML = rows.map(([k, v]) => `<div><span>${k}</span><b>${v}</b><button class="copy" type="button" data-copy="${v}">Copy</button></div>`).join("");
+  $$("#bank .copy").forEach((b) => b.onclick = () => navigator.clipboard.writeText(b.dataset.copy).then(() => toast("Copied")).catch(() => { const r = document.createRange(); r.selectNodeContents(b.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); }));
+}
+
+// Form links. A viewform link gets "?usp=pp_url&<source entry>=..." only if you add the Source entry id below.
+const SOURCE_ENTRY = { self: "", her: "", stall: "" };
+let anyForm = false;
+for (const k of ["self", "her", "stall"]) {
+  const a = $(`#form-${k}-link`), url = SETTINGS.FORMS[k];
+  if (!url) { a.addEventListener("click", (e) => { e.preventDefault(); $("#preview-note").hidden = false; toast("Form not connected yet"); }); continue; }
+  anyForm = true;
+  a.href = SOURCE_ENTRY[k] ? `${url}${url.includes("?") ? "&" : "?"}usp=pp_url&${SOURCE_ENTRY[k]}=${encodeURIComponent(SOURCE)}` : url;
+  if (SETTINGS.EMBED_FORMS) {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      const box = $("#embed");
+      box.hidden = false;
+      box.innerHTML = `<iframe src="${a.href.replace("viewform", "viewform?embedded=true")}" style="width:100%;height:1400px;border:0;border-radius:20px;background:#fff" title="Registration form"></iframe>`;
+      box.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+}
+if (!anyForm) $("#preview-note").hidden = false;
+// "Register a stall" in the Stalls section opens the stall form directly once it is set; otherwise it scrolls to #enrol.
+if (SETTINGS.FORMS.stall) { const s = $("#stall-cta"); s.href = $("#form-stall-link").href; s.target = "_blank"; s.rel = "noopener"; }
+
+// Scroll reveal: headings, cards and photos fade up as they come into view; cards in a grid follow one another.
+// Nothing is hidden unless this runs, and it is skipped for visitors who prefer reduced motion.
+(() => {
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const groups = [".pains", ".ab-grid", ".vm", ".circle", ".path", ".flow", ".criteria", ".cats", ".steps", ".founders", ".stalls", ".regcards", ".moments", ".prep", ".floor", ".timeline", ".benefits", ".howto", ".cg-more", "footer .wrap"];
+  const singles = "section:not(.hero) .eyebrow, section:not(.hero) h2, section:not(.hero) h3, section:not(.hero) p, section:not(.hero) ul, section:not(.hero) .cta, .panel, .photo, .cover, .cg2-wide, .about-logo, .pg, details, .lead-form, .vcard, .funnel, .tabs";
+  const picked = new Map();
+  groups.forEach((sel) => document.querySelectorAll(sel).forEach((g) => [...g.children].forEach((el, i) => picked.set(el, (i % 6) * 0.12))));
+  document.querySelectorAll(singles).forEach((el) => { if (!picked.has(el)) picked.set(el, -1); });
+  const all = [...picked.keys()];
+  const els = all.filter((el) => !el.closest(".hero") && !all.some((p) => p !== el && p.contains(el)));
+  // Loose blocks that sit next to each other (heading, text, buttons) follow one another too.
+  const order = new Map();
+  els.forEach((el) => { if (picked.get(el) >= 0) return; const n = order.get(el.parentElement) || 0; order.set(el.parentElement, n + 1); picked.set(el, Math.min(n * 0.14, 0.7)); });
+  const kind = (el) => el.matches("h2") ? "fx-h" : el.matches(".eyebrow") && innerWidth > 760 ? "fx-eb" : el.matches(".photo, .cover, .cg2-wide") ? "fx-img" : "";
+  const done = (el) => { el.classList.remove("fx-rv", "fx-in", "fx-h", "fx-eb", "fx-img"); el.style.removeProperty("--d"); };
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const el = e.target; io.unobserve(el); el.classList.add("fx-in");
+    setTimeout(() => done(el), 2700 + picked.get(el) * 1000);
+  }), { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+  els.forEach((el) => { el.classList.add("fx-rv"); const k = kind(el); if (k) el.classList.add(k); el.style.setProperty("--d", picked.get(el) + "s"); io.observe(el); });
+
+  // Cards tilt slightly towards the mouse, with a gold spotlight under the pointer (mouse and trackpad only).
+  if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.querySelectorAll(".pain, .ab, .vm-card, .crit, .circle .c, .path > div, .flow > div, .step, .cat, .stall, .vcard, .reg, .hstep, .moment, .cgm, .founder").forEach((c) => {
+      c.classList.add("fx-tilt");
+      c.addEventListener("pointermove", (ev) => {
+        const r = c.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
+        c.style.setProperty("--mx", x * 100 + "%"); c.style.setProperty("--my", y * 100 + "%");
+        c.style.setProperty("--rx", ((0.5 - y) * 7).toFixed(2) + "deg"); c.style.setProperty("--ry", ((x - 0.5) * 9).toFixed(2) + "deg");
+      });
+      c.addEventListener("pointerleave", () => { c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); });
+    });
+  }
+
+  // Countdown digits give a small pop each time they change.
+  document.querySelectorAll("#count b").forEach((b) => { let last = b.textContent; new MutationObserver(() => {
+    if (b.textContent === last) return; last = b.textContent;
+    b.classList.remove("fx-tick"); void b.offsetWidth; b.classList.add("fx-tick");
+  }).observe(b, { childList: true, characterData: true, subtree: true }); });
+})();
+</script>
+</body>
+</html>
